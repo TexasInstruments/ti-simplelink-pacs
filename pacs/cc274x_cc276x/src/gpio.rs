@@ -1,0 +1,858 @@
+#[repr(C)]
+#[doc = "Register block"]
+pub struct RegisterBlock {
+    desc: Desc,
+    descex: Descex,
+    _reserved2: [u8; 0x3c],
+    imask: Imask,
+    imaskex: Imaskex,
+    ris: Ris,
+    risex: Risex,
+    mis: Mis,
+    misex: Misex,
+    iset: Iset,
+    isetex: Isetex,
+    iclr: Iclr,
+    iclrex: Iclrex,
+    imset: Imset,
+    imsetex: Imsetex,
+    imclr: Imclr,
+    imclrex: Imclrex,
+    _reserved16: [u8; 0x84],
+    dout3_0: Dout3_0,
+    dout7_4: Dout7_4,
+    dout11_8: Dout11_8,
+    dout15_12: Dout15_12,
+    dout19_16: Dout19_16,
+    dout23_20: Dout23_20,
+    dout27_24: Dout27_24,
+    dout31_28: Dout31_28,
+    dout35_32: Dout35_32,
+    dout39_36: Dout39_36,
+    _reserved26: [u8; 0xd8],
+    dout31_0: Dout31_0,
+    dout63_32: Dout63_32,
+    _reserved28: [u8; 0x08],
+    doutset31_0: Doutset31_0,
+    doutset63_32: Doutset63_32,
+    _reserved30: [u8; 0x08],
+    doutclr31_0: Doutclr31_0,
+    doutclr63_32: Doutclr63_32,
+    _reserved32: [u8; 0x08],
+    douttgl31_0: Douttgl31_0,
+    douttgl63_32: Douttgl63_32,
+    _reserved34: [u8; 0xc8],
+    douttgl3_0: Douttgl3_0,
+    douttgl7_4: Douttgl7_4,
+    douttgl11_8: Douttgl11_8,
+    douttgl15_12: Douttgl15_12,
+    douttgl19_16: Douttgl19_16,
+    douttgl23_20: Douttgl23_20,
+    douttgl27_24: Douttgl27_24,
+    douttgl31_28: Douttgl31_28,
+    douttgl35_32: Douttgl35_32,
+    douttgl39_36: Douttgl39_36,
+    _reserved44: [u8; 0xd8],
+    doe3_0: Doe3_0,
+    doe7_4: Doe7_4,
+    doe11_8: Doe11_8,
+    doe15_12: Doe15_12,
+    doe19_16: Doe19_16,
+    doe23_20: Doe23_20,
+    doe27_24: Doe27_24,
+    doe31_28: Doe31_28,
+    doe35_32: Doe35_32,
+    doe39_36: Doe39_36,
+    _reserved54: [u8; 0xd8],
+    doe31_0: Doe31_0,
+    doe63_32: Doe63_32,
+    _reserved56: [u8; 0x08],
+    doeset31_0: Doeset31_0,
+    doeset63_32: Doeset63_32,
+    _reserved58: [u8; 0x08],
+    doeclr31_0: Doeclr31_0,
+    doeclr63_32: Doeclr63_32,
+    _reserved60: [u8; 0x08],
+    doetgl31_0: Doetgl31_0,
+    doetgl63_32: Doetgl63_32,
+    _reserved62: [u8; 0xc8],
+    din3_0: Din3_0,
+    din7_4: Din7_4,
+    din11_8: Din11_8,
+    din15_12: Din15_12,
+    din19_16: Din19_16,
+    din23_20: Din23_20,
+    din27_24: Din27_24,
+    din31_28: Din31_28,
+    din35_32: Din35_32,
+    din39_36: Din39_36,
+    _reserved72: [u8; 0xd8],
+    din31_0: Din31_0,
+    din63_32: Din63_32,
+    _reserved74: [u8; 0xf8],
+    evtcfg: Evtcfg,
+    _reserved75: [u8; 0x0c],
+    evtcfg1: Evtcfg1,
+}
+impl RegisterBlock {
+    #[doc = "0x00 - Description Register. This register provides IP module ID, revision information, instance index and standard MMR registers offset."]
+    #[inline(always)]
+    pub const fn desc(&self) -> &Desc {
+        &self.desc
+    }
+    #[doc = "0x04 - Provide IP-specific instance information"]
+    #[inline(always)]
+    pub const fn descex(&self) -> &Descex {
+        &self.descex
+    }
+    #[doc = "0x44 - Interrupt mask for DIO pins"]
+    #[inline(always)]
+    pub const fn imask(&self) -> &Imask {
+        &self.imask
+    }
+    #[doc = "0x48 - Interrupt mask for DIO pins"]
+    #[inline(always)]
+    pub const fn imaskex(&self) -> &Imaskex {
+        &self.imaskex
+    }
+    #[doc = "0x4c - Raw interrupt flag for DIO pins"]
+    #[inline(always)]
+    pub const fn ris(&self) -> &Ris {
+        &self.ris
+    }
+    #[doc = "0x50 - Raw interrupt flag for DIO pins"]
+    #[inline(always)]
+    pub const fn risex(&self) -> &Risex {
+        &self.risex
+    }
+    #[doc = "0x54 - Masked interrupt flag for DIO pins"]
+    #[inline(always)]
+    pub const fn mis(&self) -> &Mis {
+        &self.mis
+    }
+    #[doc = "0x58 - Masked interrupt flag for DIO pins"]
+    #[inline(always)]
+    pub const fn misex(&self) -> &Misex {
+        &self.misex
+    }
+    #[doc = "0x5c - Set interrupt flag in RIS by writing a one"]
+    #[inline(always)]
+    pub const fn iset(&self) -> &Iset {
+        &self.iset
+    }
+    #[doc = "0x60 - Set interrupt flag in RIS by writing a one"]
+    #[inline(always)]
+    pub const fn isetex(&self) -> &Isetex {
+        &self.isetex
+    }
+    #[doc = "0x64 - Clear interrupt flag in RIS by writing a one"]
+    #[inline(always)]
+    pub const fn iclr(&self) -> &Iclr {
+        &self.iclr
+    }
+    #[doc = "0x68 - Clear interrupt flag in RIS by writing a one"]
+    #[inline(always)]
+    pub const fn iclrex(&self) -> &Iclrex {
+        &self.iclrex
+    }
+    #[doc = "0x6c - Set interrupt mask in IMASK by writing a one"]
+    #[inline(always)]
+    pub const fn imset(&self) -> &Imset {
+        &self.imset
+    }
+    #[doc = "0x70 - Set interrupt mask in IMASK by writing a one"]
+    #[inline(always)]
+    pub const fn imsetex(&self) -> &Imsetex {
+        &self.imsetex
+    }
+    #[doc = "0x74 - Clear interrupt mask in IMASK by writing a one"]
+    #[inline(always)]
+    pub const fn imclr(&self) -> &Imclr {
+        &self.imclr
+    }
+    #[doc = "0x78 - Clear interrupt mask in IMASK by writing a one"]
+    #[inline(always)]
+    pub const fn imclrex(&self) -> &Imclrex {
+        &self.imclrex
+    }
+    #[doc = "0x100 - Alias register for byte access to DOUT31_0\\[3:0\\] bits."]
+    #[inline(always)]
+    pub const fn dout3_0(&self) -> &Dout3_0 {
+        &self.dout3_0
+    }
+    #[doc = "0x104 - Alias register for byte access to DOUT31_0\\[7:4\\] bits"]
+    #[inline(always)]
+    pub const fn dout7_4(&self) -> &Dout7_4 {
+        &self.dout7_4
+    }
+    #[doc = "0x108 - Alias register for byte access to DOUT31_0\\[11:8\\] bits"]
+    #[inline(always)]
+    pub const fn dout11_8(&self) -> &Dout11_8 {
+        &self.dout11_8
+    }
+    #[doc = "0x10c - Alias register for byte access to DOUT31_0\\[15:12\\] bits"]
+    #[inline(always)]
+    pub const fn dout15_12(&self) -> &Dout15_12 {
+        &self.dout15_12
+    }
+    #[doc = "0x110 - Alias register for byte access to DOUT31_0\\[19:16\\] bits"]
+    #[inline(always)]
+    pub const fn dout19_16(&self) -> &Dout19_16 {
+        &self.dout19_16
+    }
+    #[doc = "0x114 - Alias register for byte access to DOUT31_0\\[23:20\\] bits"]
+    #[inline(always)]
+    pub const fn dout23_20(&self) -> &Dout23_20 {
+        &self.dout23_20
+    }
+    #[doc = "0x118 - Alias register for byte access to DOUT31_0\\[27:24\\] bits"]
+    #[inline(always)]
+    pub const fn dout27_24(&self) -> &Dout27_24 {
+        &self.dout27_24
+    }
+    #[doc = "0x11c - Alias register for byte access to DOUT31_0\\[31:28\\] bits"]
+    #[inline(always)]
+    pub const fn dout31_28(&self) -> &Dout31_28 {
+        &self.dout31_28
+    }
+    #[doc = "0x120 - Alias register for byte access to DOUT63_32\\[35:32\\] bits"]
+    #[inline(always)]
+    pub const fn dout35_32(&self) -> &Dout35_32 {
+        &self.dout35_32
+    }
+    #[doc = "0x124 - Alias register for byte access to DOUT63_32\\[39:36\\] bits"]
+    #[inline(always)]
+    pub const fn dout39_36(&self) -> &Dout39_36 {
+        &self.dout39_36
+    }
+    #[doc = "0x200 - Data Output for DIO 31 to 0 pins."]
+    #[inline(always)]
+    pub const fn dout31_0(&self) -> &Dout31_0 {
+        &self.dout31_0
+    }
+    #[doc = "0x204 - Data Output for DIO 63 to 32 pins."]
+    #[inline(always)]
+    pub const fn dout63_32(&self) -> &Dout63_32 {
+        &self.dout63_32
+    }
+    #[doc = "0x210 - Alias regiser to set the corresponding bits of DOUT31_0 register."]
+    #[inline(always)]
+    pub const fn doutset31_0(&self) -> &Doutset31_0 {
+        &self.doutset31_0
+    }
+    #[doc = "0x214 - Alias regiser to set the corresponding bits of DOUT63_32 register."]
+    #[inline(always)]
+    pub const fn doutset63_32(&self) -> &Doutset63_32 {
+        &self.doutset63_32
+    }
+    #[doc = "0x220 - Alias regiser to clear the corresponding bits of DOUT31_0 register."]
+    #[inline(always)]
+    pub const fn doutclr31_0(&self) -> &Doutclr31_0 {
+        &self.doutclr31_0
+    }
+    #[doc = "0x224 - Alias regiser to clear the corresponding bits of DOUT63_32 register."]
+    #[inline(always)]
+    pub const fn doutclr63_32(&self) -> &Doutclr63_32 {
+        &self.doutclr63_32
+    }
+    #[doc = "0x230 - Alias regiser to toggle the corresponding bits of DOUT31_0 register."]
+    #[inline(always)]
+    pub const fn douttgl31_0(&self) -> &Douttgl31_0 {
+        &self.douttgl31_0
+    }
+    #[doc = "0x234 - Alias regiser to toggle the corresponding bits of DOUT63_32 register."]
+    #[inline(always)]
+    pub const fn douttgl63_32(&self) -> &Douttgl63_32 {
+        &self.douttgl63_32
+    }
+    #[doc = "0x300 - Alias regiser to toggle the corresponding bits of DOUT31_0\\[3:0\\] register."]
+    #[inline(always)]
+    pub const fn douttgl3_0(&self) -> &Douttgl3_0 {
+        &self.douttgl3_0
+    }
+    #[doc = "0x304 - Alias regiser to toggle the corresponding bits of DOUT31_0\\[7:4\\] register."]
+    #[inline(always)]
+    pub const fn douttgl7_4(&self) -> &Douttgl7_4 {
+        &self.douttgl7_4
+    }
+    #[doc = "0x308 - Alias regiser to toggle the corresponding bits of DOUT31_0\\[11:8\\] register."]
+    #[inline(always)]
+    pub const fn douttgl11_8(&self) -> &Douttgl11_8 {
+        &self.douttgl11_8
+    }
+    #[doc = "0x30c - Alias regiser to toggle the corresponding bits of DOUT31_0\\[15:12\\] register."]
+    #[inline(always)]
+    pub const fn douttgl15_12(&self) -> &Douttgl15_12 {
+        &self.douttgl15_12
+    }
+    #[doc = "0x310 - Alias regiser to toggle the corresponding bits of DOUT31_0\\[19:16\\] register."]
+    #[inline(always)]
+    pub const fn douttgl19_16(&self) -> &Douttgl19_16 {
+        &self.douttgl19_16
+    }
+    #[doc = "0x314 - Alias regiser to toggle the corresponding bits of DOUT31_0\\[23:20\\] register."]
+    #[inline(always)]
+    pub const fn douttgl23_20(&self) -> &Douttgl23_20 {
+        &self.douttgl23_20
+    }
+    #[doc = "0x318 - Alias regiser to toggle the corresponding bits of DOUT31_0\\[27:24\\] register."]
+    #[inline(always)]
+    pub const fn douttgl27_24(&self) -> &Douttgl27_24 {
+        &self.douttgl27_24
+    }
+    #[doc = "0x31c - Alias regiser to toggle the corresponding bits of DOUT31_0\\[31:28\\] register."]
+    #[inline(always)]
+    pub const fn douttgl31_28(&self) -> &Douttgl31_28 {
+        &self.douttgl31_28
+    }
+    #[doc = "0x320 - Alias regiser to toggle the corresponding bits of DOUT63_32\\[35:32\\] register."]
+    #[inline(always)]
+    pub const fn douttgl35_32(&self) -> &Douttgl35_32 {
+        &self.douttgl35_32
+    }
+    #[doc = "0x324 - Alias regiser to toggle the corresponding bits of DOUT63_32\\[39:36\\] register."]
+    #[inline(always)]
+    pub const fn douttgl39_36(&self) -> &Douttgl39_36 {
+        &self.douttgl39_36
+    }
+    #[doc = "0x400 - Alias register for byte access to DOE31_0\\[3:0\\] bits."]
+    #[inline(always)]
+    pub const fn doe3_0(&self) -> &Doe3_0 {
+        &self.doe3_0
+    }
+    #[doc = "0x404 - Alias register for byte access to DOE31_0\\[7:4\\] bits."]
+    #[inline(always)]
+    pub const fn doe7_4(&self) -> &Doe7_4 {
+        &self.doe7_4
+    }
+    #[doc = "0x408 - Alias register for byte access to DOE31_0\\[11:8\\] bits."]
+    #[inline(always)]
+    pub const fn doe11_8(&self) -> &Doe11_8 {
+        &self.doe11_8
+    }
+    #[doc = "0x40c - Alias register for byte access to DOE31_0\\[15:12\\] bits."]
+    #[inline(always)]
+    pub const fn doe15_12(&self) -> &Doe15_12 {
+        &self.doe15_12
+    }
+    #[doc = "0x410 - Alias register for byte access to DOE31_0\\[19:16\\] bits."]
+    #[inline(always)]
+    pub const fn doe19_16(&self) -> &Doe19_16 {
+        &self.doe19_16
+    }
+    #[doc = "0x414 - Alias register for byte access to DOE31_0\\[23:20\\] bits."]
+    #[inline(always)]
+    pub const fn doe23_20(&self) -> &Doe23_20 {
+        &self.doe23_20
+    }
+    #[doc = "0x418 - Alias register for byte access to DOE31_0\\[24:27\\] bits."]
+    #[inline(always)]
+    pub const fn doe27_24(&self) -> &Doe27_24 {
+        &self.doe27_24
+    }
+    #[doc = "0x41c - Alias register for byte access to DOE31_0\\[31:28\\] bits."]
+    #[inline(always)]
+    pub const fn doe31_28(&self) -> &Doe31_28 {
+        &self.doe31_28
+    }
+    #[doc = "0x420 - Alias register for byte access to DOE63_32\\[35:32\\] bits."]
+    #[inline(always)]
+    pub const fn doe35_32(&self) -> &Doe35_32 {
+        &self.doe35_32
+    }
+    #[doc = "0x424 - Alias register for byte access to DOE63_32\\[39:36\\] bits."]
+    #[inline(always)]
+    pub const fn doe39_36(&self) -> &Doe39_36 {
+        &self.doe39_36
+    }
+    #[doc = "0x500 - Data output enable for DIO 31 to 0 pins."]
+    #[inline(always)]
+    pub const fn doe31_0(&self) -> &Doe31_0 {
+        &self.doe31_0
+    }
+    #[doc = "0x504 - Data output enable for DIO 63 to 32 pins."]
+    #[inline(always)]
+    pub const fn doe63_32(&self) -> &Doe63_32 {
+        &self.doe63_32
+    }
+    #[doc = "0x510 - Alias regiser to set the corresponding bits of DOE31_0 register."]
+    #[inline(always)]
+    pub const fn doeset31_0(&self) -> &Doeset31_0 {
+        &self.doeset31_0
+    }
+    #[doc = "0x514 - Alias regiser to set the corresponding bits of DOE63_32 register."]
+    #[inline(always)]
+    pub const fn doeset63_32(&self) -> &Doeset63_32 {
+        &self.doeset63_32
+    }
+    #[doc = "0x520 - Alias regiser to clear the corresponding bits of DOE31_0 register."]
+    #[inline(always)]
+    pub const fn doeclr31_0(&self) -> &Doeclr31_0 {
+        &self.doeclr31_0
+    }
+    #[doc = "0x524 - Alias regiser to clear the corresponding bits of DOE63_32 register."]
+    #[inline(always)]
+    pub const fn doeclr63_32(&self) -> &Doeclr63_32 {
+        &self.doeclr63_32
+    }
+    #[doc = "0x530 - Alias regiser to toggle the corresponding bits of DOE31_0 register."]
+    #[inline(always)]
+    pub const fn doetgl31_0(&self) -> &Doetgl31_0 {
+        &self.doetgl31_0
+    }
+    #[doc = "0x534 - Alias regiser to toggle the corresponding bits of DOE63_32 register."]
+    #[inline(always)]
+    pub const fn doetgl63_32(&self) -> &Doetgl63_32 {
+        &self.doetgl63_32
+    }
+    #[doc = "0x600 - Alias register for byte access to DIN31_0\\[3:0\\] bits."]
+    #[inline(always)]
+    pub const fn din3_0(&self) -> &Din3_0 {
+        &self.din3_0
+    }
+    #[doc = "0x604 - Alias register for byte access to DIN31_0\\[7:4\\] bits."]
+    #[inline(always)]
+    pub const fn din7_4(&self) -> &Din7_4 {
+        &self.din7_4
+    }
+    #[doc = "0x608 - Alias register for byte access to DIN31_0\\[11:8\\] bits."]
+    #[inline(always)]
+    pub const fn din11_8(&self) -> &Din11_8 {
+        &self.din11_8
+    }
+    #[doc = "0x60c - Alias register for byte access to DIN31_0\\[15:12\\] bits."]
+    #[inline(always)]
+    pub const fn din15_12(&self) -> &Din15_12 {
+        &self.din15_12
+    }
+    #[doc = "0x610 - Alias register for byte access to DIN31_0\\[19:16\\] bits."]
+    #[inline(always)]
+    pub const fn din19_16(&self) -> &Din19_16 {
+        &self.din19_16
+    }
+    #[doc = "0x614 - Alias register for byte access to DIN31_0\\[23:20\\] bits."]
+    #[inline(always)]
+    pub const fn din23_20(&self) -> &Din23_20 {
+        &self.din23_20
+    }
+    #[doc = "0x618 - Alias register for byte access to DIN31_0\\[24:27\\] bits."]
+    #[inline(always)]
+    pub const fn din27_24(&self) -> &Din27_24 {
+        &self.din27_24
+    }
+    #[doc = "0x61c - Alias register for byte access to DIN31_0\\[31:28\\] bits."]
+    #[inline(always)]
+    pub const fn din31_28(&self) -> &Din31_28 {
+        &self.din31_28
+    }
+    #[doc = "0x620 - Alias register for byte access to DIN63_32\\[35:32\\] bits."]
+    #[inline(always)]
+    pub const fn din35_32(&self) -> &Din35_32 {
+        &self.din35_32
+    }
+    #[doc = "0x624 - Alias register for byte access to DIN63_32\\[39:36\\] bits."]
+    #[inline(always)]
+    pub const fn din39_36(&self) -> &Din39_36 {
+        &self.din39_36
+    }
+    #[doc = "0x700 - Data input from DIO 31 to 0 pins."]
+    #[inline(always)]
+    pub const fn din31_0(&self) -> &Din31_0 {
+        &self.din31_0
+    }
+    #[doc = "0x704 - Data input from DIO 63 to 32 pins."]
+    #[inline(always)]
+    pub const fn din63_32(&self) -> &Din63_32 {
+        &self.din63_32
+    }
+    #[doc = "0x800 - Event configuration 0. This register is used to select DIO for GPIO to publish event on SVT event fabric. It also contains enable bit that is used to mask the event."]
+    #[inline(always)]
+    pub const fn evtcfg(&self) -> &Evtcfg {
+        &self.evtcfg
+    }
+    #[doc = "0x810 - Event configuration 1. This register is used to select DIO for GPIO to publish event on SVT event fabric. It also contains enable bit that is used to mask the event."]
+    #[inline(always)]
+    pub const fn evtcfg1(&self) -> &Evtcfg1 {
+        &self.evtcfg1
+    }
+}
+#[doc = "DESC (r) register accessor: Description Register. This register provides IP module ID, revision information, instance index and standard MMR registers offset.\n\nYou can [`read`](crate::Reg::read) this register and get [`desc::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@desc`] module"]
+#[doc(alias = "DESC")]
+pub type Desc = crate::Reg<desc::DescSpec>;
+#[doc = "Description Register. This register provides IP module ID, revision information, instance index and standard MMR registers offset."]
+pub mod desc;
+#[doc = "DESCEX (r) register accessor: Provide IP-specific instance information\n\nYou can [`read`](crate::Reg::read) this register and get [`descex::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@descex`] module"]
+#[doc(alias = "DESCEX")]
+pub type Descex = crate::Reg<descex::DescexSpec>;
+#[doc = "Provide IP-specific instance information"]
+pub mod descex;
+#[doc = "IMASK (rw) register accessor: Interrupt mask for DIO pins\n\nYou can [`read`](crate::Reg::read) this register and get [`imask::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`imask::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@imask`] module"]
+#[doc(alias = "IMASK")]
+pub type Imask = crate::Reg<imask::ImaskSpec>;
+#[doc = "Interrupt mask for DIO pins"]
+pub mod imask;
+#[doc = "IMASKEX (rw) register accessor: Interrupt mask for DIO pins\n\nYou can [`read`](crate::Reg::read) this register and get [`imaskex::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`imaskex::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@imaskex`] module"]
+#[doc(alias = "IMASKEX")]
+pub type Imaskex = crate::Reg<imaskex::ImaskexSpec>;
+#[doc = "Interrupt mask for DIO pins"]
+pub mod imaskex;
+#[doc = "RIS (r) register accessor: Raw interrupt flag for DIO pins\n\nYou can [`read`](crate::Reg::read) this register and get [`ris::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ris`] module"]
+#[doc(alias = "RIS")]
+pub type Ris = crate::Reg<ris::RisSpec>;
+#[doc = "Raw interrupt flag for DIO pins"]
+pub mod ris;
+#[doc = "RISEX (r) register accessor: Raw interrupt flag for DIO pins\n\nYou can [`read`](crate::Reg::read) this register and get [`risex::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@risex`] module"]
+#[doc(alias = "RISEX")]
+pub type Risex = crate::Reg<risex::RisexSpec>;
+#[doc = "Raw interrupt flag for DIO pins"]
+pub mod risex;
+#[doc = "MIS (r) register accessor: Masked interrupt flag for DIO pins\n\nYou can [`read`](crate::Reg::read) this register and get [`mis::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@mis`] module"]
+#[doc(alias = "MIS")]
+pub type Mis = crate::Reg<mis::MisSpec>;
+#[doc = "Masked interrupt flag for DIO pins"]
+pub mod mis;
+#[doc = "MISEX (r) register accessor: Masked interrupt flag for DIO pins\n\nYou can [`read`](crate::Reg::read) this register and get [`misex::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@misex`] module"]
+#[doc(alias = "MISEX")]
+pub type Misex = crate::Reg<misex::MisexSpec>;
+#[doc = "Masked interrupt flag for DIO pins"]
+pub mod misex;
+#[doc = "ISET (w) register accessor: Set interrupt flag in RIS by writing a one\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`iset::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@iset`] module"]
+#[doc(alias = "ISET")]
+pub type Iset = crate::Reg<iset::IsetSpec>;
+#[doc = "Set interrupt flag in RIS by writing a one"]
+pub mod iset;
+#[doc = "ISETEX (w) register accessor: Set interrupt flag in RIS by writing a one\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`isetex::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@isetex`] module"]
+#[doc(alias = "ISETEX")]
+pub type Isetex = crate::Reg<isetex::IsetexSpec>;
+#[doc = "Set interrupt flag in RIS by writing a one"]
+pub mod isetex;
+#[doc = "ICLR (w) register accessor: Clear interrupt flag in RIS by writing a one\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`iclr::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@iclr`] module"]
+#[doc(alias = "ICLR")]
+pub type Iclr = crate::Reg<iclr::IclrSpec>;
+#[doc = "Clear interrupt flag in RIS by writing a one"]
+pub mod iclr;
+#[doc = "ICLREX (w) register accessor: Clear interrupt flag in RIS by writing a one\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`iclrex::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@iclrex`] module"]
+#[doc(alias = "ICLREX")]
+pub type Iclrex = crate::Reg<iclrex::IclrexSpec>;
+#[doc = "Clear interrupt flag in RIS by writing a one"]
+pub mod iclrex;
+#[doc = "IMSET (w) register accessor: Set interrupt mask in IMASK by writing a one\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`imset::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@imset`] module"]
+#[doc(alias = "IMSET")]
+pub type Imset = crate::Reg<imset::ImsetSpec>;
+#[doc = "Set interrupt mask in IMASK by writing a one"]
+pub mod imset;
+#[doc = "IMSETEX (w) register accessor: Set interrupt mask in IMASK by writing a one\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`imsetex::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@imsetex`] module"]
+#[doc(alias = "IMSETEX")]
+pub type Imsetex = crate::Reg<imsetex::ImsetexSpec>;
+#[doc = "Set interrupt mask in IMASK by writing a one"]
+pub mod imsetex;
+#[doc = "IMCLR (w) register accessor: Clear interrupt mask in IMASK by writing a one\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`imclr::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@imclr`] module"]
+#[doc(alias = "IMCLR")]
+pub type Imclr = crate::Reg<imclr::ImclrSpec>;
+#[doc = "Clear interrupt mask in IMASK by writing a one"]
+pub mod imclr;
+#[doc = "IMCLREX (w) register accessor: Clear interrupt mask in IMASK by writing a one\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`imclrex::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@imclrex`] module"]
+#[doc(alias = "IMCLREX")]
+pub type Imclrex = crate::Reg<imclrex::ImclrexSpec>;
+#[doc = "Clear interrupt mask in IMASK by writing a one"]
+pub mod imclrex;
+#[doc = "DOUT3_0 (rw) register accessor: Alias register for byte access to DOUT31_0\\[3:0\\] bits.\n\nYou can [`read`](crate::Reg::read) this register and get [`dout3_0::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dout3_0::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dout3_0`] module"]
+#[doc(alias = "DOUT3_0")]
+pub type Dout3_0 = crate::Reg<dout3_0::Dout3_0Spec>;
+#[doc = "Alias register for byte access to DOUT31_0\\[3:0\\] bits."]
+pub mod dout3_0;
+#[doc = "DOUT7_4 (rw) register accessor: Alias register for byte access to DOUT31_0\\[7:4\\] bits\n\nYou can [`read`](crate::Reg::read) this register and get [`dout7_4::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dout7_4::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dout7_4`] module"]
+#[doc(alias = "DOUT7_4")]
+pub type Dout7_4 = crate::Reg<dout7_4::Dout7_4Spec>;
+#[doc = "Alias register for byte access to DOUT31_0\\[7:4\\] bits"]
+pub mod dout7_4;
+#[doc = "DOUT11_8 (rw) register accessor: Alias register for byte access to DOUT31_0\\[11:8\\] bits\n\nYou can [`read`](crate::Reg::read) this register and get [`dout11_8::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dout11_8::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dout11_8`] module"]
+#[doc(alias = "DOUT11_8")]
+pub type Dout11_8 = crate::Reg<dout11_8::Dout11_8Spec>;
+#[doc = "Alias register for byte access to DOUT31_0\\[11:8\\] bits"]
+pub mod dout11_8;
+#[doc = "DOUT15_12 (rw) register accessor: Alias register for byte access to DOUT31_0\\[15:12\\] bits\n\nYou can [`read`](crate::Reg::read) this register and get [`dout15_12::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dout15_12::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dout15_12`] module"]
+#[doc(alias = "DOUT15_12")]
+pub type Dout15_12 = crate::Reg<dout15_12::Dout15_12Spec>;
+#[doc = "Alias register for byte access to DOUT31_0\\[15:12\\] bits"]
+pub mod dout15_12;
+#[doc = "DOUT19_16 (rw) register accessor: Alias register for byte access to DOUT31_0\\[19:16\\] bits\n\nYou can [`read`](crate::Reg::read) this register and get [`dout19_16::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dout19_16::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dout19_16`] module"]
+#[doc(alias = "DOUT19_16")]
+pub type Dout19_16 = crate::Reg<dout19_16::Dout19_16Spec>;
+#[doc = "Alias register for byte access to DOUT31_0\\[19:16\\] bits"]
+pub mod dout19_16;
+#[doc = "DOUT23_20 (rw) register accessor: Alias register for byte access to DOUT31_0\\[23:20\\] bits\n\nYou can [`read`](crate::Reg::read) this register and get [`dout23_20::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dout23_20::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dout23_20`] module"]
+#[doc(alias = "DOUT23_20")]
+pub type Dout23_20 = crate::Reg<dout23_20::Dout23_20Spec>;
+#[doc = "Alias register for byte access to DOUT31_0\\[23:20\\] bits"]
+pub mod dout23_20;
+#[doc = "DOUT27_24 (rw) register accessor: Alias register for byte access to DOUT31_0\\[27:24\\] bits\n\nYou can [`read`](crate::Reg::read) this register and get [`dout27_24::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dout27_24::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dout27_24`] module"]
+#[doc(alias = "DOUT27_24")]
+pub type Dout27_24 = crate::Reg<dout27_24::Dout27_24Spec>;
+#[doc = "Alias register for byte access to DOUT31_0\\[27:24\\] bits"]
+pub mod dout27_24;
+#[doc = "DOUT31_28 (rw) register accessor: Alias register for byte access to DOUT31_0\\[31:28\\] bits\n\nYou can [`read`](crate::Reg::read) this register and get [`dout31_28::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dout31_28::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dout31_28`] module"]
+#[doc(alias = "DOUT31_28")]
+pub type Dout31_28 = crate::Reg<dout31_28::Dout31_28Spec>;
+#[doc = "Alias register for byte access to DOUT31_0\\[31:28\\] bits"]
+pub mod dout31_28;
+#[doc = "DOUT35_32 (rw) register accessor: Alias register for byte access to DOUT63_32\\[35:32\\] bits\n\nYou can [`read`](crate::Reg::read) this register and get [`dout35_32::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dout35_32::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dout35_32`] module"]
+#[doc(alias = "DOUT35_32")]
+pub type Dout35_32 = crate::Reg<dout35_32::Dout35_32Spec>;
+#[doc = "Alias register for byte access to DOUT63_32\\[35:32\\] bits"]
+pub mod dout35_32;
+#[doc = "DOUT39_36 (rw) register accessor: Alias register for byte access to DOUT63_32\\[39:36\\] bits\n\nYou can [`read`](crate::Reg::read) this register and get [`dout39_36::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dout39_36::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dout39_36`] module"]
+#[doc(alias = "DOUT39_36")]
+pub type Dout39_36 = crate::Reg<dout39_36::Dout39_36Spec>;
+#[doc = "Alias register for byte access to DOUT63_32\\[39:36\\] bits"]
+pub mod dout39_36;
+#[doc = "DOUT31_0 (rw) register accessor: Data Output for DIO 31 to 0 pins.\n\nYou can [`read`](crate::Reg::read) this register and get [`dout31_0::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dout31_0::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dout31_0`] module"]
+#[doc(alias = "DOUT31_0")]
+pub type Dout31_0 = crate::Reg<dout31_0::Dout31_0Spec>;
+#[doc = "Data Output for DIO 31 to 0 pins."]
+pub mod dout31_0;
+#[doc = "DOUT63_32 (rw) register accessor: Data Output for DIO 63 to 32 pins.\n\nYou can [`read`](crate::Reg::read) this register and get [`dout63_32::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dout63_32::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dout63_32`] module"]
+#[doc(alias = "DOUT63_32")]
+pub type Dout63_32 = crate::Reg<dout63_32::Dout63_32Spec>;
+#[doc = "Data Output for DIO 63 to 32 pins."]
+pub mod dout63_32;
+#[doc = "DOUTSET31_0 (w) register accessor: Alias regiser to set the corresponding bits of DOUT31_0 register.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`doutset31_0::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@doutset31_0`] module"]
+#[doc(alias = "DOUTSET31_0")]
+pub type Doutset31_0 = crate::Reg<doutset31_0::Doutset31_0Spec>;
+#[doc = "Alias regiser to set the corresponding bits of DOUT31_0 register."]
+pub mod doutset31_0;
+#[doc = "DOUTSET63_32 (w) register accessor: Alias regiser to set the corresponding bits of DOUT63_32 register.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`doutset63_32::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@doutset63_32`] module"]
+#[doc(alias = "DOUTSET63_32")]
+pub type Doutset63_32 = crate::Reg<doutset63_32::Doutset63_32Spec>;
+#[doc = "Alias regiser to set the corresponding bits of DOUT63_32 register."]
+pub mod doutset63_32;
+#[doc = "DOUTCLR31_0 (w) register accessor: Alias regiser to clear the corresponding bits of DOUT31_0 register.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`doutclr31_0::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@doutclr31_0`] module"]
+#[doc(alias = "DOUTCLR31_0")]
+pub type Doutclr31_0 = crate::Reg<doutclr31_0::Doutclr31_0Spec>;
+#[doc = "Alias regiser to clear the corresponding bits of DOUT31_0 register."]
+pub mod doutclr31_0;
+#[doc = "DOUTCLR63_32 (w) register accessor: Alias regiser to clear the corresponding bits of DOUT63_32 register.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`doutclr63_32::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@doutclr63_32`] module"]
+#[doc(alias = "DOUTCLR63_32")]
+pub type Doutclr63_32 = crate::Reg<doutclr63_32::Doutclr63_32Spec>;
+#[doc = "Alias regiser to clear the corresponding bits of DOUT63_32 register."]
+pub mod doutclr63_32;
+#[doc = "DOUTTGL31_0 (w) register accessor: Alias regiser to toggle the corresponding bits of DOUT31_0 register.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`douttgl31_0::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@douttgl31_0`] module"]
+#[doc(alias = "DOUTTGL31_0")]
+pub type Douttgl31_0 = crate::Reg<douttgl31_0::Douttgl31_0Spec>;
+#[doc = "Alias regiser to toggle the corresponding bits of DOUT31_0 register."]
+pub mod douttgl31_0;
+#[doc = "DOUTTGL63_32 (w) register accessor: Alias regiser to toggle the corresponding bits of DOUT63_32 register.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`douttgl63_32::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@douttgl63_32`] module"]
+#[doc(alias = "DOUTTGL63_32")]
+pub type Douttgl63_32 = crate::Reg<douttgl63_32::Douttgl63_32Spec>;
+#[doc = "Alias regiser to toggle the corresponding bits of DOUT63_32 register."]
+pub mod douttgl63_32;
+#[doc = "DOUTTGL3_0 (w) register accessor: Alias regiser to toggle the corresponding bits of DOUT31_0\\[3:0\\] register.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`douttgl3_0::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@douttgl3_0`] module"]
+#[doc(alias = "DOUTTGL3_0")]
+pub type Douttgl3_0 = crate::Reg<douttgl3_0::Douttgl3_0Spec>;
+#[doc = "Alias regiser to toggle the corresponding bits of DOUT31_0\\[3:0\\] register."]
+pub mod douttgl3_0;
+#[doc = "DOUTTGL7_4 (w) register accessor: Alias regiser to toggle the corresponding bits of DOUT31_0\\[7:4\\] register.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`douttgl7_4::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@douttgl7_4`] module"]
+#[doc(alias = "DOUTTGL7_4")]
+pub type Douttgl7_4 = crate::Reg<douttgl7_4::Douttgl7_4Spec>;
+#[doc = "Alias regiser to toggle the corresponding bits of DOUT31_0\\[7:4\\] register."]
+pub mod douttgl7_4;
+#[doc = "DOUTTGL11_8 (w) register accessor: Alias regiser to toggle the corresponding bits of DOUT31_0\\[11:8\\] register.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`douttgl11_8::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@douttgl11_8`] module"]
+#[doc(alias = "DOUTTGL11_8")]
+pub type Douttgl11_8 = crate::Reg<douttgl11_8::Douttgl11_8Spec>;
+#[doc = "Alias regiser to toggle the corresponding bits of DOUT31_0\\[11:8\\] register."]
+pub mod douttgl11_8;
+#[doc = "DOUTTGL15_12 (w) register accessor: Alias regiser to toggle the corresponding bits of DOUT31_0\\[15:12\\] register.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`douttgl15_12::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@douttgl15_12`] module"]
+#[doc(alias = "DOUTTGL15_12")]
+pub type Douttgl15_12 = crate::Reg<douttgl15_12::Douttgl15_12Spec>;
+#[doc = "Alias regiser to toggle the corresponding bits of DOUT31_0\\[15:12\\] register."]
+pub mod douttgl15_12;
+#[doc = "DOUTTGL19_16 (w) register accessor: Alias regiser to toggle the corresponding bits of DOUT31_0\\[19:16\\] register.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`douttgl19_16::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@douttgl19_16`] module"]
+#[doc(alias = "DOUTTGL19_16")]
+pub type Douttgl19_16 = crate::Reg<douttgl19_16::Douttgl19_16Spec>;
+#[doc = "Alias regiser to toggle the corresponding bits of DOUT31_0\\[19:16\\] register."]
+pub mod douttgl19_16;
+#[doc = "DOUTTGL23_20 (w) register accessor: Alias regiser to toggle the corresponding bits of DOUT31_0\\[23:20\\] register.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`douttgl23_20::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@douttgl23_20`] module"]
+#[doc(alias = "DOUTTGL23_20")]
+pub type Douttgl23_20 = crate::Reg<douttgl23_20::Douttgl23_20Spec>;
+#[doc = "Alias regiser to toggle the corresponding bits of DOUT31_0\\[23:20\\] register."]
+pub mod douttgl23_20;
+#[doc = "DOUTTGL27_24 (w) register accessor: Alias regiser to toggle the corresponding bits of DOUT31_0\\[27:24\\] register.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`douttgl27_24::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@douttgl27_24`] module"]
+#[doc(alias = "DOUTTGL27_24")]
+pub type Douttgl27_24 = crate::Reg<douttgl27_24::Douttgl27_24Spec>;
+#[doc = "Alias regiser to toggle the corresponding bits of DOUT31_0\\[27:24\\] register."]
+pub mod douttgl27_24;
+#[doc = "DOUTTGL31_28 (w) register accessor: Alias regiser to toggle the corresponding bits of DOUT31_0\\[31:28\\] register.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`douttgl31_28::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@douttgl31_28`] module"]
+#[doc(alias = "DOUTTGL31_28")]
+pub type Douttgl31_28 = crate::Reg<douttgl31_28::Douttgl31_28Spec>;
+#[doc = "Alias regiser to toggle the corresponding bits of DOUT31_0\\[31:28\\] register."]
+pub mod douttgl31_28;
+#[doc = "DOUTTGL35_32 (w) register accessor: Alias regiser to toggle the corresponding bits of DOUT63_32\\[35:32\\] register.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`douttgl35_32::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@douttgl35_32`] module"]
+#[doc(alias = "DOUTTGL35_32")]
+pub type Douttgl35_32 = crate::Reg<douttgl35_32::Douttgl35_32Spec>;
+#[doc = "Alias regiser to toggle the corresponding bits of DOUT63_32\\[35:32\\] register."]
+pub mod douttgl35_32;
+#[doc = "DOUTTGL39_36 (w) register accessor: Alias regiser to toggle the corresponding bits of DOUT63_32\\[39:36\\] register.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`douttgl39_36::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@douttgl39_36`] module"]
+#[doc(alias = "DOUTTGL39_36")]
+pub type Douttgl39_36 = crate::Reg<douttgl39_36::Douttgl39_36Spec>;
+#[doc = "Alias regiser to toggle the corresponding bits of DOUT63_32\\[39:36\\] register."]
+pub mod douttgl39_36;
+#[doc = "DOE3_0 (rw) register accessor: Alias register for byte access to DOE31_0\\[3:0\\] bits.\n\nYou can [`read`](crate::Reg::read) this register and get [`doe3_0::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`doe3_0::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@doe3_0`] module"]
+#[doc(alias = "DOE3_0")]
+pub type Doe3_0 = crate::Reg<doe3_0::Doe3_0Spec>;
+#[doc = "Alias register for byte access to DOE31_0\\[3:0\\] bits."]
+pub mod doe3_0;
+#[doc = "DOE7_4 (rw) register accessor: Alias register for byte access to DOE31_0\\[7:4\\] bits.\n\nYou can [`read`](crate::Reg::read) this register and get [`doe7_4::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`doe7_4::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@doe7_4`] module"]
+#[doc(alias = "DOE7_4")]
+pub type Doe7_4 = crate::Reg<doe7_4::Doe7_4Spec>;
+#[doc = "Alias register for byte access to DOE31_0\\[7:4\\] bits."]
+pub mod doe7_4;
+#[doc = "DOE11_8 (rw) register accessor: Alias register for byte access to DOE31_0\\[11:8\\] bits.\n\nYou can [`read`](crate::Reg::read) this register and get [`doe11_8::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`doe11_8::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@doe11_8`] module"]
+#[doc(alias = "DOE11_8")]
+pub type Doe11_8 = crate::Reg<doe11_8::Doe11_8Spec>;
+#[doc = "Alias register for byte access to DOE31_0\\[11:8\\] bits."]
+pub mod doe11_8;
+#[doc = "DOE15_12 (rw) register accessor: Alias register for byte access to DOE31_0\\[15:12\\] bits.\n\nYou can [`read`](crate::Reg::read) this register and get [`doe15_12::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`doe15_12::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@doe15_12`] module"]
+#[doc(alias = "DOE15_12")]
+pub type Doe15_12 = crate::Reg<doe15_12::Doe15_12Spec>;
+#[doc = "Alias register for byte access to DOE31_0\\[15:12\\] bits."]
+pub mod doe15_12;
+#[doc = "DOE19_16 (rw) register accessor: Alias register for byte access to DOE31_0\\[19:16\\] bits.\n\nYou can [`read`](crate::Reg::read) this register and get [`doe19_16::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`doe19_16::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@doe19_16`] module"]
+#[doc(alias = "DOE19_16")]
+pub type Doe19_16 = crate::Reg<doe19_16::Doe19_16Spec>;
+#[doc = "Alias register for byte access to DOE31_0\\[19:16\\] bits."]
+pub mod doe19_16;
+#[doc = "DOE23_20 (rw) register accessor: Alias register for byte access to DOE31_0\\[23:20\\] bits.\n\nYou can [`read`](crate::Reg::read) this register and get [`doe23_20::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`doe23_20::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@doe23_20`] module"]
+#[doc(alias = "DOE23_20")]
+pub type Doe23_20 = crate::Reg<doe23_20::Doe23_20Spec>;
+#[doc = "Alias register for byte access to DOE31_0\\[23:20\\] bits."]
+pub mod doe23_20;
+#[doc = "DOE27_24 (rw) register accessor: Alias register for byte access to DOE31_0\\[24:27\\] bits.\n\nYou can [`read`](crate::Reg::read) this register and get [`doe27_24::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`doe27_24::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@doe27_24`] module"]
+#[doc(alias = "DOE27_24")]
+pub type Doe27_24 = crate::Reg<doe27_24::Doe27_24Spec>;
+#[doc = "Alias register for byte access to DOE31_0\\[24:27\\] bits."]
+pub mod doe27_24;
+#[doc = "DOE31_28 (rw) register accessor: Alias register for byte access to DOE31_0\\[31:28\\] bits.\n\nYou can [`read`](crate::Reg::read) this register and get [`doe31_28::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`doe31_28::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@doe31_28`] module"]
+#[doc(alias = "DOE31_28")]
+pub type Doe31_28 = crate::Reg<doe31_28::Doe31_28Spec>;
+#[doc = "Alias register for byte access to DOE31_0\\[31:28\\] bits."]
+pub mod doe31_28;
+#[doc = "DOE35_32 (rw) register accessor: Alias register for byte access to DOE63_32\\[35:32\\] bits.\n\nYou can [`read`](crate::Reg::read) this register and get [`doe35_32::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`doe35_32::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@doe35_32`] module"]
+#[doc(alias = "DOE35_32")]
+pub type Doe35_32 = crate::Reg<doe35_32::Doe35_32Spec>;
+#[doc = "Alias register for byte access to DOE63_32\\[35:32\\] bits."]
+pub mod doe35_32;
+#[doc = "DOE39_36 (rw) register accessor: Alias register for byte access to DOE63_32\\[39:36\\] bits.\n\nYou can [`read`](crate::Reg::read) this register and get [`doe39_36::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`doe39_36::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@doe39_36`] module"]
+#[doc(alias = "DOE39_36")]
+pub type Doe39_36 = crate::Reg<doe39_36::Doe39_36Spec>;
+#[doc = "Alias register for byte access to DOE63_32\\[39:36\\] bits."]
+pub mod doe39_36;
+#[doc = "DOE31_0 (rw) register accessor: Data output enable for DIO 31 to 0 pins.\n\nYou can [`read`](crate::Reg::read) this register and get [`doe31_0::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`doe31_0::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@doe31_0`] module"]
+#[doc(alias = "DOE31_0")]
+pub type Doe31_0 = crate::Reg<doe31_0::Doe31_0Spec>;
+#[doc = "Data output enable for DIO 31 to 0 pins."]
+pub mod doe31_0;
+#[doc = "DOE63_32 (rw) register accessor: Data output enable for DIO 63 to 32 pins.\n\nYou can [`read`](crate::Reg::read) this register and get [`doe63_32::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`doe63_32::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@doe63_32`] module"]
+#[doc(alias = "DOE63_32")]
+pub type Doe63_32 = crate::Reg<doe63_32::Doe63_32Spec>;
+#[doc = "Data output enable for DIO 63 to 32 pins."]
+pub mod doe63_32;
+#[doc = "DOESET31_0 (w) register accessor: Alias regiser to set the corresponding bits of DOE31_0 register.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`doeset31_0::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@doeset31_0`] module"]
+#[doc(alias = "DOESET31_0")]
+pub type Doeset31_0 = crate::Reg<doeset31_0::Doeset31_0Spec>;
+#[doc = "Alias regiser to set the corresponding bits of DOE31_0 register."]
+pub mod doeset31_0;
+#[doc = "DOESET63_32 (w) register accessor: Alias regiser to set the corresponding bits of DOE63_32 register.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`doeset63_32::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@doeset63_32`] module"]
+#[doc(alias = "DOESET63_32")]
+pub type Doeset63_32 = crate::Reg<doeset63_32::Doeset63_32Spec>;
+#[doc = "Alias regiser to set the corresponding bits of DOE63_32 register."]
+pub mod doeset63_32;
+#[doc = "DOECLR31_0 (w) register accessor: Alias regiser to clear the corresponding bits of DOE31_0 register.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`doeclr31_0::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@doeclr31_0`] module"]
+#[doc(alias = "DOECLR31_0")]
+pub type Doeclr31_0 = crate::Reg<doeclr31_0::Doeclr31_0Spec>;
+#[doc = "Alias regiser to clear the corresponding bits of DOE31_0 register."]
+pub mod doeclr31_0;
+#[doc = "DOECLR63_32 (w) register accessor: Alias regiser to clear the corresponding bits of DOE63_32 register.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`doeclr63_32::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@doeclr63_32`] module"]
+#[doc(alias = "DOECLR63_32")]
+pub type Doeclr63_32 = crate::Reg<doeclr63_32::Doeclr63_32Spec>;
+#[doc = "Alias regiser to clear the corresponding bits of DOE63_32 register."]
+pub mod doeclr63_32;
+#[doc = "DOETGL31_0 (w) register accessor: Alias regiser to toggle the corresponding bits of DOE31_0 register.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`doetgl31_0::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@doetgl31_0`] module"]
+#[doc(alias = "DOETGL31_0")]
+pub type Doetgl31_0 = crate::Reg<doetgl31_0::Doetgl31_0Spec>;
+#[doc = "Alias regiser to toggle the corresponding bits of DOE31_0 register."]
+pub mod doetgl31_0;
+#[doc = "DOETGL63_32 (w) register accessor: Alias regiser to toggle the corresponding bits of DOE63_32 register.\n\nYou can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`doetgl63_32::W`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@doetgl63_32`] module"]
+#[doc(alias = "DOETGL63_32")]
+pub type Doetgl63_32 = crate::Reg<doetgl63_32::Doetgl63_32Spec>;
+#[doc = "Alias regiser to toggle the corresponding bits of DOE63_32 register."]
+pub mod doetgl63_32;
+#[doc = "DIN3_0 (r) register accessor: Alias register for byte access to DIN31_0\\[3:0\\] bits.\n\nYou can [`read`](crate::Reg::read) this register and get [`din3_0::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@din3_0`] module"]
+#[doc(alias = "DIN3_0")]
+pub type Din3_0 = crate::Reg<din3_0::Din3_0Spec>;
+#[doc = "Alias register for byte access to DIN31_0\\[3:0\\] bits."]
+pub mod din3_0;
+#[doc = "DIN7_4 (r) register accessor: Alias register for byte access to DIN31_0\\[7:4\\] bits.\n\nYou can [`read`](crate::Reg::read) this register and get [`din7_4::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@din7_4`] module"]
+#[doc(alias = "DIN7_4")]
+pub type Din7_4 = crate::Reg<din7_4::Din7_4Spec>;
+#[doc = "Alias register for byte access to DIN31_0\\[7:4\\] bits."]
+pub mod din7_4;
+#[doc = "DIN11_8 (r) register accessor: Alias register for byte access to DIN31_0\\[11:8\\] bits.\n\nYou can [`read`](crate::Reg::read) this register and get [`din11_8::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@din11_8`] module"]
+#[doc(alias = "DIN11_8")]
+pub type Din11_8 = crate::Reg<din11_8::Din11_8Spec>;
+#[doc = "Alias register for byte access to DIN31_0\\[11:8\\] bits."]
+pub mod din11_8;
+#[doc = "DIN15_12 (r) register accessor: Alias register for byte access to DIN31_0\\[15:12\\] bits.\n\nYou can [`read`](crate::Reg::read) this register and get [`din15_12::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@din15_12`] module"]
+#[doc(alias = "DIN15_12")]
+pub type Din15_12 = crate::Reg<din15_12::Din15_12Spec>;
+#[doc = "Alias register for byte access to DIN31_0\\[15:12\\] bits."]
+pub mod din15_12;
+#[doc = "DIN19_16 (r) register accessor: Alias register for byte access to DIN31_0\\[19:16\\] bits.\n\nYou can [`read`](crate::Reg::read) this register and get [`din19_16::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@din19_16`] module"]
+#[doc(alias = "DIN19_16")]
+pub type Din19_16 = crate::Reg<din19_16::Din19_16Spec>;
+#[doc = "Alias register for byte access to DIN31_0\\[19:16\\] bits."]
+pub mod din19_16;
+#[doc = "DIN23_20 (r) register accessor: Alias register for byte access to DIN31_0\\[23:20\\] bits.\n\nYou can [`read`](crate::Reg::read) this register and get [`din23_20::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@din23_20`] module"]
+#[doc(alias = "DIN23_20")]
+pub type Din23_20 = crate::Reg<din23_20::Din23_20Spec>;
+#[doc = "Alias register for byte access to DIN31_0\\[23:20\\] bits."]
+pub mod din23_20;
+#[doc = "DIN27_24 (r) register accessor: Alias register for byte access to DIN31_0\\[24:27\\] bits.\n\nYou can [`read`](crate::Reg::read) this register and get [`din27_24::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@din27_24`] module"]
+#[doc(alias = "DIN27_24")]
+pub type Din27_24 = crate::Reg<din27_24::Din27_24Spec>;
+#[doc = "Alias register for byte access to DIN31_0\\[24:27\\] bits."]
+pub mod din27_24;
+#[doc = "DIN31_28 (r) register accessor: Alias register for byte access to DIN31_0\\[31:28\\] bits.\n\nYou can [`read`](crate::Reg::read) this register and get [`din31_28::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@din31_28`] module"]
+#[doc(alias = "DIN31_28")]
+pub type Din31_28 = crate::Reg<din31_28::Din31_28Spec>;
+#[doc = "Alias register for byte access to DIN31_0\\[31:28\\] bits."]
+pub mod din31_28;
+#[doc = "DIN35_32 (r) register accessor: Alias register for byte access to DIN63_32\\[35:32\\] bits.\n\nYou can [`read`](crate::Reg::read) this register and get [`din35_32::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@din35_32`] module"]
+#[doc(alias = "DIN35_32")]
+pub type Din35_32 = crate::Reg<din35_32::Din35_32Spec>;
+#[doc = "Alias register for byte access to DIN63_32\\[35:32\\] bits."]
+pub mod din35_32;
+#[doc = "DIN39_36 (r) register accessor: Alias register for byte access to DIN63_32\\[39:36\\] bits.\n\nYou can [`read`](crate::Reg::read) this register and get [`din39_36::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@din39_36`] module"]
+#[doc(alias = "DIN39_36")]
+pub type Din39_36 = crate::Reg<din39_36::Din39_36Spec>;
+#[doc = "Alias register for byte access to DIN63_32\\[39:36\\] bits."]
+pub mod din39_36;
+#[doc = "DIN31_0 (r) register accessor: Data input from DIO 31 to 0 pins.\n\nYou can [`read`](crate::Reg::read) this register and get [`din31_0::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@din31_0`] module"]
+#[doc(alias = "DIN31_0")]
+pub type Din31_0 = crate::Reg<din31_0::Din31_0Spec>;
+#[doc = "Data input from DIO 31 to 0 pins."]
+pub mod din31_0;
+#[doc = "DIN63_32 (r) register accessor: Data input from DIO 63 to 32 pins.\n\nYou can [`read`](crate::Reg::read) this register and get [`din63_32::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@din63_32`] module"]
+#[doc(alias = "DIN63_32")]
+pub type Din63_32 = crate::Reg<din63_32::Din63_32Spec>;
+#[doc = "Data input from DIO 63 to 32 pins."]
+pub mod din63_32;
+#[doc = "EVTCFG (rw) register accessor: Event configuration 0. This register is used to select DIO for GPIO to publish event on SVT event fabric. It also contains enable bit that is used to mask the event.\n\nYou can [`read`](crate::Reg::read) this register and get [`evtcfg::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`evtcfg::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@evtcfg`] module"]
+#[doc(alias = "EVTCFG")]
+pub type Evtcfg = crate::Reg<evtcfg::EvtcfgSpec>;
+#[doc = "Event configuration 0. This register is used to select DIO for GPIO to publish event on SVT event fabric. It also contains enable bit that is used to mask the event."]
+pub mod evtcfg;
+#[doc = "EVTCFG1 (rw) register accessor: Event configuration 1. This register is used to select DIO for GPIO to publish event on SVT event fabric. It also contains enable bit that is used to mask the event.\n\nYou can [`read`](crate::Reg::read) this register and get [`evtcfg1::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`evtcfg1::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@evtcfg1`] module"]
+#[doc(alias = "EVTCFG1")]
+pub type Evtcfg1 = crate::Reg<evtcfg1::Evtcfg1Spec>;
+#[doc = "Event configuration 1. This register is used to select DIO for GPIO to publish event on SVT event fabric. It also contains enable bit that is used to mask the event."]
+pub mod evtcfg1;

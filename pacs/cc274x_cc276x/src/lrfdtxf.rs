@@ -1,0 +1,17 @@
+#[repr(C)]
+#[doc = "Register block"]
+pub struct RegisterBlock {
+    txd: Txd,
+}
+impl RegisterBlock {
+    #[doc = "0x00 - TX FIFO data. When written the register data is pushed to the TX FIFO. When read, data is popped from the TX FIFO"]
+    #[inline(always)]
+    pub const fn txd(&self) -> &Txd {
+        &self.txd
+    }
+}
+#[doc = "TXD (rw) register accessor: TX FIFO data. When written the register data is pushed to the TX FIFO. When read, data is popped from the TX FIFO\n\nYou can [`read`](crate::Reg::read) this register and get [`txd::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`txd::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\n<div class=\"warning\">One or more dependent resources other than the current register are immediately affected by a read operation.</div>\n\nFor information about available fields see [`mod@txd`] module"]
+#[doc(alias = "TXD")]
+pub type Txd = crate::Reg<txd::TxdSpec>;
+#[doc = "TX FIFO data. When written the register data is pushed to the TX FIFO. When read, data is popped from the TX FIFO"]
+pub mod txd;

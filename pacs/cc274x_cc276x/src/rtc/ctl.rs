@@ -1,0 +1,55 @@
+#[doc = "Register `CTL` reader"]
+pub type R = crate::R<CtlSpec>;
+#[doc = "Register `CTL` writer"]
+pub type W = crate::W<CtlSpec>;
+#[doc = "RTC counter reset. Writing 1 to this bit will reset the RTC counter, and cause it to resume counting from 0x0\n\nValue on reset: 0"]
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum Rst {
+    #[doc = "1: Reset the timer."]
+    Clr = 1,
+    #[doc = "0: No effect"]
+    Noeff = 0,
+}
+impl From<Rst> for bool {
+    #[inline(always)]
+    fn from(variant: Rst) -> Self {
+        variant as u8 != 0
+    }
+}
+#[doc = "Field `RST` writer - RTC counter reset. Writing 1 to this bit will reset the RTC counter, and cause it to resume counting from 0x0"]
+pub type RstW<'a, REG> = crate::BitWriter<'a, REG, Rst>;
+impl<'a, REG> RstW<'a, REG>
+where
+    REG: crate::Writable + crate::RegisterSpec,
+{
+    #[doc = "Reset the timer."]
+    #[inline(always)]
+    pub fn clr(self) -> &'a mut crate::W<REG> {
+        self.variant(Rst::Clr)
+    }
+    #[doc = "No effect"]
+    #[inline(always)]
+    pub fn noeff(self) -> &'a mut crate::W<REG> {
+        self.variant(Rst::Noeff)
+    }
+}
+impl W {
+    #[doc = "Bit 0 - RTC counter reset. Writing 1 to this bit will reset the RTC counter, and cause it to resume counting from 0x0"]
+    #[inline(always)]
+    pub fn rst(&mut self) -> RstW<'_, CtlSpec> {
+        RstW::new(self, 0)
+    }
+}
+#[doc = "RTC Control register. This register controls resetting the of RTC counter\n\nYou can [`read`](crate::Reg::read) this register and get [`ctl::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ctl::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+pub struct CtlSpec;
+impl crate::RegisterSpec for CtlSpec {
+    type Ux = u32;
+}
+#[doc = "`read()` method returns [`ctl::R`](R) reader structure"]
+impl crate::Readable for CtlSpec {}
+#[doc = "`write(|w| ..)` method takes [`ctl::W`](W) writer structure"]
+impl crate::Writable for CtlSpec {
+    type Safety = crate::Unsafe;
+}
+#[doc = "`reset()` method sets CTL to value 0"]
+impl crate::Resettable for CtlSpec {}
