@@ -5,7 +5,7 @@
   <img alt="Texas Instruments Logo" src="https://www.ti.com/content/dam/ticom/images/identities/ti-brand/ti-hz-2c-pos-rgb.svg" width="300">
 </picture>
 
-# <TI SimpleLink PACs>
+# TI SimpleLink PACs
 
 This repository contains TI's `TI SimpleLink PACs` Software Development Kit (SDK).
 
@@ -33,8 +33,8 @@ The PACs are listed below:
 
 | PAC                 | Supported Devices                                                                      | TI SDK Link                                                                        | target                       |
 |---------------------|----------------------------------------------------------------------------------------|------------------------------------------------------------------------------------|------------------------------|
-| `cc23x0r5`          | CC2340R5                                                                               | https://github.com/TexasInstruments/simplelink-lowpower-f3-sdk                     | `thumbv6m-none-eabi`         |
-| `cc27xxx10`         | CC2745R10-Q1                                                                           | https://github.com/TexasInstruments/simplelink-lowpower-f3-sdk                     | `thumbv8m.main-none-eabihf`  |
+| `cc23x0r5`          | CC23x0R5 family                                                                        | https://github.com/TexasInstruments/simplelink-lowpower-f3-sdk                     | `thumbv6m-none-eabi`         |
+| `cc27xxx10`         | CC27xxx10 family                                                                       | https://github.com/TexasInstruments/simplelink-lowpower-f3-sdk                     | `thumbv8m.main-none-eabihf`  |
 
 ## Setup Instructions
 
@@ -59,7 +59,8 @@ Install other Rust deps using Cargo:
 cargo xtask install-deps
 ```
 
-This will install svd2rust and form, which are used to generate the PACS.
+This installs svd2rust and form, which generate the PACs, and probe-rs, which
+flashes and tests the examples, each at the version this repo needs.
 
 ### Updating PACs
 
