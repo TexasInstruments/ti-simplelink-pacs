@@ -1,0 +1,35 @@
+#[doc = "Register `RXD` reader"]
+pub type R = crate::R<RxdSpec>;
+#[doc = "Register `RXD` writer"]
+pub type W = crate::W<RxdSpec>;
+#[doc = "Field `VAL` reader - SACI command response word. RXCTL.RXDSTA automatically set upon write. RXCTL.RXDSTA automatically cleared upon read (flush operation)."]
+pub type ValR = crate::FieldReader<u32>;
+#[doc = "Field `VAL` writer - SACI command response word. RXCTL.RXDSTA automatically set upon write. RXCTL.RXDSTA automatically cleared upon read (flush operation)."]
+pub type ValW<'a, REG> = crate::FieldWriter<'a, REG, 32, u32>;
+impl R {
+    #[doc = "Bits 0:31 - SACI command response word. RXCTL.RXDSTA automatically set upon write. RXCTL.RXDSTA automatically cleared upon read (flush operation)."]
+    #[inline(always)]
+    pub fn val(&self) -> ValR {
+        ValR::new(self.bits)
+    }
+}
+impl W {
+    #[doc = "Bits 0:31 - SACI command response word. RXCTL.RXDSTA automatically set upon write. RXCTL.RXDSTA automatically cleared upon read (flush operation)."]
+    #[inline(always)]
+    pub fn val(&mut self) -> ValW<'_, RxdSpec> {
+        ValW::new(self, 0)
+    }
+}
+#[doc = "Receive data register. This register is used to send SACI command response data from the device to the host. The device (boot code) can write the RXD register. This updates the value of RXD, and sets RXCTL.RXDSTA = FULL. The device should only write RXD while RXCTL.RXDSTA = EMPTY. If the device incorrectly writes RXD while RXCTL.RXDSTA = FULL, this will just update the value of RXD. The device (boot code) can read the RXD register in order to flush it. This sets RXCTL.RXDSTA = EMPTY. The host (SWD interface) can only read the RXD register. This sets RXCTL.RXDSTA = EMPTY. The host should only read RXD while RXCTL.RXDSTA = FULL. If the host incorrectly reads RXD while RXCTL.RXDSTA = EMPTY, this will just return the value of RXD. If the device writes RXD on the same clock cycle as the host reads RXD: The host reads the old RXD value. RXD is updated with the new value, and RXCTL.RXDSTA is set to FULL.\n\nYou can [`read`](crate::Reg::read) this register and get [`rxd::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`rxd::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\n<div class=\"warning\">One or more dependent resources other than the current register are immediately affected by a read operation.</div>"]
+pub struct RxdSpec;
+impl crate::RegisterSpec for RxdSpec {
+    type Ux = u32;
+}
+#[doc = "`read()` method returns [`rxd::R`](R) reader structure"]
+impl crate::Readable for RxdSpec {}
+#[doc = "`write(|w| ..)` method takes [`rxd::W`](W) writer structure"]
+impl crate::Writable for RxdSpec {
+    type Safety = crate::Unsafe;
+}
+#[doc = "`reset()` method sets RXD to value 0"]
+impl crate::Resettable for RxdSpec {}
