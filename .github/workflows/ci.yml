@@ -43,6 +43,8 @@ jobs:
             target: thumbv6m-none-eabi
           - pac: cc27xxx10
             target: thumbv8m.main-none-eabihf
+          - pac: cc274x_cc276x
+            target: thumbv8m.main-none-eabihf
     env:
       RUSTFLAGS: -D warnings
       RUSTDOCFLAGS: -D warnings
@@ -76,6 +78,8 @@ jobs:
             target: thumbv6m-none-eabi
           - pac: cc27xxx10
             target: thumbv8m.main-none-eabihf
+          - pac: cc274x_cc276x
+            target: thumbv8m.main-none-eabihf
     env:
       RUSTUP_TOOLCHAIN: stable
       RUSTFLAGS: -D warnings
@@ -94,7 +98,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        pac: [cc23x0r5, cc27xxx10]
+        pac: [cc23x0r5, cc27xxx10, cc274x_cc276x]
     env:
       RUSTFLAGS: -D warnings
     defaults:
