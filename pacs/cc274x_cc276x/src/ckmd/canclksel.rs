@@ -1,0 +1,187 @@
+#[doc = "Register `CANCLKSEL` reader"]
+pub type R = crate::R<CanclkselSpec>;
+#[doc = "Register `CANCLKSEL` writer"]
+pub type W = crate::W<CanclkselSpec>;
+#[doc = "Select audio frequency clock source Software should make sure that proper clock is selected before enabling the audio IP.\n\nValue on reset: 0"]
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+#[repr(u8)]
+pub enum Src0 {
+    #[doc = "2: 96MHz CLKHF"]
+    Clkhf = 2,
+    #[doc = "1: AFOSC clock"]
+    Clkaf = 1,
+    #[doc = "0: Clock disabled"]
+    Dis = 0,
+}
+impl From<Src0> for u8 {
+    #[inline(always)]
+    fn from(variant: Src0) -> Self {
+        variant as _
+    }
+}
+impl crate::FieldSpec for Src0 {
+    type Ux = u8;
+}
+impl crate::IsEnum for Src0 {}
+#[doc = "Field `SRC0` reader - Select audio frequency clock source Software should make sure that proper clock is selected before enabling the audio IP."]
+pub type Src0R = crate::FieldReader<Src0>;
+impl Src0R {
+    #[doc = "Get enumerated values variant"]
+    #[inline(always)]
+    pub const fn variant(&self) -> Option<Src0> {
+        match self.bits {
+            2 => Some(Src0::Clkhf),
+            1 => Some(Src0::Clkaf),
+            0 => Some(Src0::Dis),
+            _ => None,
+        }
+    }
+    #[doc = "96MHz CLKHF"]
+    #[inline(always)]
+    pub fn is_clkhf(&self) -> bool {
+        *self == Src0::Clkhf
+    }
+    #[doc = "AFOSC clock"]
+    #[inline(always)]
+    pub fn is_clkaf(&self) -> bool {
+        *self == Src0::Clkaf
+    }
+    #[doc = "Clock disabled"]
+    #[inline(always)]
+    pub fn is_dis(&self) -> bool {
+        *self == Src0::Dis
+    }
+}
+#[doc = "Field `SRC0` writer - Select audio frequency clock source Software should make sure that proper clock is selected before enabling the audio IP."]
+pub type Src0W<'a, REG> = crate::FieldWriter<'a, REG, 2, Src0>;
+impl<'a, REG> Src0W<'a, REG>
+where
+    REG: crate::Writable + crate::RegisterSpec,
+    REG::Ux: From<u8>,
+{
+    #[doc = "96MHz CLKHF"]
+    #[inline(always)]
+    pub fn clkhf(self) -> &'a mut crate::W<REG> {
+        self.variant(Src0::Clkhf)
+    }
+    #[doc = "AFOSC clock"]
+    #[inline(always)]
+    pub fn clkaf(self) -> &'a mut crate::W<REG> {
+        self.variant(Src0::Clkaf)
+    }
+    #[doc = "Clock disabled"]
+    #[inline(always)]
+    pub fn dis(self) -> &'a mut crate::W<REG> {
+        self.variant(Src0::Dis)
+    }
+}
+#[doc = "Select audio frequency clock source Software should make sure that proper clock is selected before enabling the audio IP.\n\nValue on reset: 0"]
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+#[repr(u8)]
+pub enum Src1 {
+    #[doc = "2: 96MHz CLKHF"]
+    Clkhf = 2,
+    #[doc = "1: AFOSC clock"]
+    Clkaf = 1,
+    #[doc = "0: Clock disabled"]
+    Dis = 0,
+}
+impl From<Src1> for u8 {
+    #[inline(always)]
+    fn from(variant: Src1) -> Self {
+        variant as _
+    }
+}
+impl crate::FieldSpec for Src1 {
+    type Ux = u8;
+}
+impl crate::IsEnum for Src1 {}
+#[doc = "Field `SRC1` reader - Select audio frequency clock source Software should make sure that proper clock is selected before enabling the audio IP."]
+pub type Src1R = crate::FieldReader<Src1>;
+impl Src1R {
+    #[doc = "Get enumerated values variant"]
+    #[inline(always)]
+    pub const fn variant(&self) -> Option<Src1> {
+        match self.bits {
+            2 => Some(Src1::Clkhf),
+            1 => Some(Src1::Clkaf),
+            0 => Some(Src1::Dis),
+            _ => None,
+        }
+    }
+    #[doc = "96MHz CLKHF"]
+    #[inline(always)]
+    pub fn is_clkhf(&self) -> bool {
+        *self == Src1::Clkhf
+    }
+    #[doc = "AFOSC clock"]
+    #[inline(always)]
+    pub fn is_clkaf(&self) -> bool {
+        *self == Src1::Clkaf
+    }
+    #[doc = "Clock disabled"]
+    #[inline(always)]
+    pub fn is_dis(&self) -> bool {
+        *self == Src1::Dis
+    }
+}
+#[doc = "Field `SRC1` writer - Select audio frequency clock source Software should make sure that proper clock is selected before enabling the audio IP."]
+pub type Src1W<'a, REG> = crate::FieldWriter<'a, REG, 2, Src1>;
+impl<'a, REG> Src1W<'a, REG>
+where
+    REG: crate::Writable + crate::RegisterSpec,
+    REG::Ux: From<u8>,
+{
+    #[doc = "96MHz CLKHF"]
+    #[inline(always)]
+    pub fn clkhf(self) -> &'a mut crate::W<REG> {
+        self.variant(Src1::Clkhf)
+    }
+    #[doc = "AFOSC clock"]
+    #[inline(always)]
+    pub fn clkaf(self) -> &'a mut crate::W<REG> {
+        self.variant(Src1::Clkaf)
+    }
+    #[doc = "Clock disabled"]
+    #[inline(always)]
+    pub fn dis(self) -> &'a mut crate::W<REG> {
+        self.variant(Src1::Dis)
+    }
+}
+impl R {
+    #[doc = "Bits 0:1 - Select audio frequency clock source Software should make sure that proper clock is selected before enabling the audio IP."]
+    #[inline(always)]
+    pub fn src0(&self) -> Src0R {
+        Src0R::new((self.bits & 3) as u8)
+    }
+    #[doc = "Bits 2:3 - Select audio frequency clock source Software should make sure that proper clock is selected before enabling the audio IP."]
+    #[inline(always)]
+    pub fn src1(&self) -> Src1R {
+        Src1R::new(((self.bits >> 2) & 3) as u8)
+    }
+}
+impl W {
+    #[doc = "Bits 0:1 - Select audio frequency clock source Software should make sure that proper clock is selected before enabling the audio IP."]
+    #[inline(always)]
+    pub fn src0(&mut self) -> Src0W<'_, CanclkselSpec> {
+        Src0W::new(self, 0)
+    }
+    #[doc = "Bits 2:3 - Select audio frequency clock source Software should make sure that proper clock is selected before enabling the audio IP."]
+    #[inline(always)]
+    pub fn src1(&mut self) -> Src1W<'_, CanclkselSpec> {
+        Src1W::new(self, 2)
+    }
+}
+#[doc = "CAN clock selection\n\nYou can [`read`](crate::Reg::read) this register and get [`canclksel::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`canclksel::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api)."]
+pub struct CanclkselSpec;
+impl crate::RegisterSpec for CanclkselSpec {
+    type Ux = u32;
+}
+#[doc = "`read()` method returns [`canclksel::R`](R) reader structure"]
+impl crate::Readable for CanclkselSpec {}
+#[doc = "`write(|w| ..)` method takes [`canclksel::W`](W) writer structure"]
+impl crate::Writable for CanclkselSpec {
+    type Safety = crate::Unsafe;
+}
+#[doc = "`reset()` method sets CANCLKSEL to value 0"]
+impl crate::Resettable for CanclkselSpec {}

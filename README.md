@@ -35,6 +35,7 @@ The PACs are listed below:
 |---------------------|----------------------------------------------------------------------------------------|------------------------------------------------------------------------------------|------------------------------|
 | `cc23x0r5`          | CC23x0R5 family                                                                        | https://github.com/TexasInstruments/simplelink-lowpower-f3-sdk                     | `thumbv6m-none-eabi`         |
 | `cc27xxx10`         | CC27xxx10 family                                                                       | https://github.com/TexasInstruments/simplelink-lowpower-f3-sdk                     | `thumbv8m.main-none-eabihf`  |
+| `cc274x_cc276x`     | CC274x_CC276x family                                                                   | https://github.com/TexasInstruments/simplelink-lowpower-f3-sdk                     | `thumbv8m.main-none-eabihf`  |
 
 ## Setup Instructions
 
@@ -81,6 +82,11 @@ cargo build --target thumbv6m-none-eabi
 
 ```bash
 cd pacs/cc27xxx10
+cargo build --target thumbv8m.main-none-eabihf
+```
+
+```bash
+cd pacs/cc274x_cc276x
 cargo build --target thumbv8m.main-none-eabihf
 ```
 
@@ -135,13 +141,16 @@ This should give an output similar to below:
 │   └── devices
 ├── pacs
 │   ├── cc23x0r5
-│   └── cc27xxx10
+│   ├── cc27xxx10
+│   └── cc274x_cc276x
 ├── svds
 │   ├── cc23x0r5.svd
-│   └── cc27xxx10.svd
+│   ├── cc27xxx10.svd
+│   └── cc274x_cc276x.svd
 ├── tests
 │   ├── cc23x0r5
-│   └── cc27xxx10
+│   ├── cc27xxx10
+│   └── cc274x_cc276x
 ├── tools
 │   └── generate_pacs.py
 └── xtask

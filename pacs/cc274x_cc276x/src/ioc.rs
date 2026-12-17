@@ -1,0 +1,547 @@
+#[repr(C)]
+#[doc = "Register block"]
+pub struct RegisterBlock {
+    desc: Desc,
+    descex: Descex,
+    _reserved2: [u8; 0xf8],
+    ioc0: Ioc0,
+    ioc1: Ioc1,
+    ioc2: Ioc2,
+    ioc3: Ioc3,
+    ioc4: Ioc4,
+    ioc5: Ioc5,
+    ioc6: Ioc6,
+    ioc7: Ioc7,
+    ioc8: Ioc8,
+    ioc9: Ioc9,
+    ioc10: Ioc10,
+    ioc11: Ioc11,
+    ioc12: Ioc12,
+    ioc13: Ioc13,
+    ioc14: Ioc14,
+    ioc15: Ioc15,
+    ioc16: Ioc16,
+    ioc17: Ioc17,
+    ioc18: Ioc18,
+    ioc19: Ioc19,
+    ioc20: Ioc20,
+    ioc21: Ioc21,
+    ioc22: Ioc22,
+    ioc23: Ioc23,
+    ioc24: Ioc24,
+    ioc25: Ioc25,
+    ioc26: Ioc26,
+    ioc27: Ioc27,
+    ioc28: Ioc28,
+    ioc29: Ioc29,
+    ioc30: Ioc30,
+    ioc31: Ioc31,
+    ioc32: Ioc32,
+    ioc33: Ioc33,
+    ioc34: Ioc34,
+    ioc35: Ioc35,
+    ioc36: Ioc36,
+    ioc37: Ioc37,
+    ioc38: Ioc38,
+    ioc39: Ioc39,
+    _reserved42: [u8; 0x0a60],
+    dtbcfg: Dtbcfg,
+    dtboe: Dtboe,
+    evtcfg: Evtcfg,
+    test: Test,
+    dtbstat: Dtbstat,
+    dtbmuxcfg0: Dtbmuxcfg0,
+    dtbmuxcfg1: Dtbmuxcfg1,
+}
+impl RegisterBlock {
+    #[doc = "0x00 - This register identifies the peripheral and its exact version."]
+    #[inline(always)]
+    pub const fn desc(&self) -> &Desc {
+        &self.desc
+    }
+    #[doc = "0x04 - This register describes the configuration of IOC."]
+    #[inline(always)]
+    pub const fn descex(&self) -> &Descex {
+        &self.descex
+    }
+    #[doc = "0x100 - Configuration of DIO0"]
+    #[inline(always)]
+    pub const fn ioc0(&self) -> &Ioc0 {
+        &self.ioc0
+    }
+    #[doc = "0x104 - Configuration of DIO1"]
+    #[inline(always)]
+    pub const fn ioc1(&self) -> &Ioc1 {
+        &self.ioc1
+    }
+    #[doc = "0x108 - Configuration of DIO2"]
+    #[inline(always)]
+    pub const fn ioc2(&self) -> &Ioc2 {
+        &self.ioc2
+    }
+    #[doc = "0x10c - Configuration of DIO3"]
+    #[inline(always)]
+    pub const fn ioc3(&self) -> &Ioc3 {
+        &self.ioc3
+    }
+    #[doc = "0x110 - Configuration of DIO4"]
+    #[inline(always)]
+    pub const fn ioc4(&self) -> &Ioc4 {
+        &self.ioc4
+    }
+    #[doc = "0x114 - Configuration of DIO5"]
+    #[inline(always)]
+    pub const fn ioc5(&self) -> &Ioc5 {
+        &self.ioc5
+    }
+    #[doc = "0x118 - Configuration of DIO6"]
+    #[inline(always)]
+    pub const fn ioc6(&self) -> &Ioc6 {
+        &self.ioc6
+    }
+    #[doc = "0x11c - Configuration of DIO7"]
+    #[inline(always)]
+    pub const fn ioc7(&self) -> &Ioc7 {
+        &self.ioc7
+    }
+    #[doc = "0x120 - Configuration of DIO8"]
+    #[inline(always)]
+    pub const fn ioc8(&self) -> &Ioc8 {
+        &self.ioc8
+    }
+    #[doc = "0x124 - Configuration of DIO9"]
+    #[inline(always)]
+    pub const fn ioc9(&self) -> &Ioc9 {
+        &self.ioc9
+    }
+    #[doc = "0x128 - Configuration of DIO10"]
+    #[inline(always)]
+    pub const fn ioc10(&self) -> &Ioc10 {
+        &self.ioc10
+    }
+    #[doc = "0x12c - Configuration of DIO11"]
+    #[inline(always)]
+    pub const fn ioc11(&self) -> &Ioc11 {
+        &self.ioc11
+    }
+    #[doc = "0x130 - Configuration of DIO12"]
+    #[inline(always)]
+    pub const fn ioc12(&self) -> &Ioc12 {
+        &self.ioc12
+    }
+    #[doc = "0x134 - Configuration of DIO13"]
+    #[inline(always)]
+    pub const fn ioc13(&self) -> &Ioc13 {
+        &self.ioc13
+    }
+    #[doc = "0x138 - Configuration of DIO14"]
+    #[inline(always)]
+    pub const fn ioc14(&self) -> &Ioc14 {
+        &self.ioc14
+    }
+    #[doc = "0x13c - Configuration of DIO15"]
+    #[inline(always)]
+    pub const fn ioc15(&self) -> &Ioc15 {
+        &self.ioc15
+    }
+    #[doc = "0x140 - Configuration of DIO16"]
+    #[inline(always)]
+    pub const fn ioc16(&self) -> &Ioc16 {
+        &self.ioc16
+    }
+    #[doc = "0x144 - Configuration of DIO17"]
+    #[inline(always)]
+    pub const fn ioc17(&self) -> &Ioc17 {
+        &self.ioc17
+    }
+    #[doc = "0x148 - Configuration of DIO18"]
+    #[inline(always)]
+    pub const fn ioc18(&self) -> &Ioc18 {
+        &self.ioc18
+    }
+    #[doc = "0x14c - Configuration of DIO19"]
+    #[inline(always)]
+    pub const fn ioc19(&self) -> &Ioc19 {
+        &self.ioc19
+    }
+    #[doc = "0x150 - Configuration of DIO20"]
+    #[inline(always)]
+    pub const fn ioc20(&self) -> &Ioc20 {
+        &self.ioc20
+    }
+    #[doc = "0x154 - Configuration of DIO21"]
+    #[inline(always)]
+    pub const fn ioc21(&self) -> &Ioc21 {
+        &self.ioc21
+    }
+    #[doc = "0x158 - Configuration of DIO22"]
+    #[inline(always)]
+    pub const fn ioc22(&self) -> &Ioc22 {
+        &self.ioc22
+    }
+    #[doc = "0x15c - Configuration of DIO23"]
+    #[inline(always)]
+    pub const fn ioc23(&self) -> &Ioc23 {
+        &self.ioc23
+    }
+    #[doc = "0x160 - Configuration of DIO24"]
+    #[inline(always)]
+    pub const fn ioc24(&self) -> &Ioc24 {
+        &self.ioc24
+    }
+    #[doc = "0x164 - Configuration of DIO25"]
+    #[inline(always)]
+    pub const fn ioc25(&self) -> &Ioc25 {
+        &self.ioc25
+    }
+    #[doc = "0x168 - Configuration of DIO26"]
+    #[inline(always)]
+    pub const fn ioc26(&self) -> &Ioc26 {
+        &self.ioc26
+    }
+    #[doc = "0x16c - Configuration of DIO27"]
+    #[inline(always)]
+    pub const fn ioc27(&self) -> &Ioc27 {
+        &self.ioc27
+    }
+    #[doc = "0x170 - Configuration of DIO28"]
+    #[inline(always)]
+    pub const fn ioc28(&self) -> &Ioc28 {
+        &self.ioc28
+    }
+    #[doc = "0x174 - Configuration of DIO29"]
+    #[inline(always)]
+    pub const fn ioc29(&self) -> &Ioc29 {
+        &self.ioc29
+    }
+    #[doc = "0x178 - Configuration of DIO30"]
+    #[inline(always)]
+    pub const fn ioc30(&self) -> &Ioc30 {
+        &self.ioc30
+    }
+    #[doc = "0x17c - Configuration of DIO31"]
+    #[inline(always)]
+    pub const fn ioc31(&self) -> &Ioc31 {
+        &self.ioc31
+    }
+    #[doc = "0x180 - Configuration of DIO32"]
+    #[inline(always)]
+    pub const fn ioc32(&self) -> &Ioc32 {
+        &self.ioc32
+    }
+    #[doc = "0x184 - Configuration of DIO33"]
+    #[inline(always)]
+    pub const fn ioc33(&self) -> &Ioc33 {
+        &self.ioc33
+    }
+    #[doc = "0x188 - Configuration of DIO34"]
+    #[inline(always)]
+    pub const fn ioc34(&self) -> &Ioc34 {
+        &self.ioc34
+    }
+    #[doc = "0x18c - Configuration of DIO35"]
+    #[inline(always)]
+    pub const fn ioc35(&self) -> &Ioc35 {
+        &self.ioc35
+    }
+    #[doc = "0x190 - Configuration of DIO36"]
+    #[inline(always)]
+    pub const fn ioc36(&self) -> &Ioc36 {
+        &self.ioc36
+    }
+    #[doc = "0x194 - Configuration of DIO37"]
+    #[inline(always)]
+    pub const fn ioc37(&self) -> &Ioc37 {
+        &self.ioc37
+    }
+    #[doc = "0x198 - Configuration of DIO38"]
+    #[inline(always)]
+    pub const fn ioc38(&self) -> &Ioc38 {
+        &self.ioc38
+    }
+    #[doc = "0x19c - Configuration of DIO39"]
+    #[inline(always)]
+    pub const fn ioc39(&self) -> &Ioc39 {
+        &self.ioc39
+    }
+    #[doc = "0xc00 - DTB configuration"]
+    #[inline(always)]
+    pub const fn dtbcfg(&self) -> &Dtbcfg {
+        &self.dtbcfg
+    }
+    #[doc = "0xc04 - DTB output enable"]
+    #[inline(always)]
+    pub const fn dtboe(&self) -> &Dtboe {
+        &self.dtboe
+    }
+    #[doc = "0xc08 - Event configuration. This register is used to select DIO for IOC to publish event on AON event fabric. It also contains enable bit that is used to mask the event and event flag bit."]
+    #[inline(always)]
+    pub const fn evtcfg(&self) -> &Evtcfg {
+        &self.evtcfg
+    }
+    #[doc = "0xc0c - Test register."]
+    #[inline(always)]
+    pub const fn test(&self) -> &Test {
+        &self.test
+    }
+    #[doc = "0xc10 - DTB status register. This register captures the value of DTBL3 mux layer output."]
+    #[inline(always)]
+    pub const fn dtbstat(&self) -> &Dtbstat {
+        &self.dtbstat
+    }
+    #[doc = "0xc14 - DTB mux configuration 0 register. This register is used to configure DTB level 0 and level 1 mux layers."]
+    #[inline(always)]
+    pub const fn dtbmuxcfg0(&self) -> &Dtbmuxcfg0 {
+        &self.dtbmuxcfg0
+    }
+    #[doc = "0xc18 - DTB mux configuration 1 register. This register is used to configure DTB level 2 and level 3 mux layers."]
+    #[inline(always)]
+    pub const fn dtbmuxcfg1(&self) -> &Dtbmuxcfg1 {
+        &self.dtbmuxcfg1
+    }
+}
+#[doc = "DESC (r) register accessor: This register identifies the peripheral and its exact version.\n\nYou can [`read`](crate::Reg::read) this register and get [`desc::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@desc`] module"]
+#[doc(alias = "DESC")]
+pub type Desc = crate::Reg<desc::DescSpec>;
+#[doc = "This register identifies the peripheral and its exact version."]
+pub mod desc;
+#[doc = "DESCEX (r) register accessor: This register describes the configuration of IOC.\n\nYou can [`read`](crate::Reg::read) this register and get [`descex::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@descex`] module"]
+#[doc(alias = "DESCEX")]
+pub type Descex = crate::Reg<descex::DescexSpec>;
+#[doc = "This register describes the configuration of IOC."]
+pub mod descex;
+#[doc = "IOC0 (rw) register accessor: Configuration of DIO0\n\nYou can [`read`](crate::Reg::read) this register and get [`ioc0::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ioc0::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc0`] module"]
+#[doc(alias = "IOC0")]
+pub type Ioc0 = crate::Reg<ioc0::Ioc0Spec>;
+#[doc = "Configuration of DIO0"]
+pub mod ioc0;
+#[doc = "IOC1 (rw) register accessor: Configuration of DIO1\n\nYou can [`read`](crate::Reg::read) this register and get [`ioc1::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ioc1::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc1`] module"]
+#[doc(alias = "IOC1")]
+pub type Ioc1 = crate::Reg<ioc1::Ioc1Spec>;
+#[doc = "Configuration of DIO1"]
+pub mod ioc1;
+#[doc = "IOC2 (rw) register accessor: Configuration of DIO2\n\nYou can [`read`](crate::Reg::read) this register and get [`ioc2::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ioc2::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc2`] module"]
+#[doc(alias = "IOC2")]
+pub type Ioc2 = crate::Reg<ioc2::Ioc2Spec>;
+#[doc = "Configuration of DIO2"]
+pub mod ioc2;
+#[doc = "IOC3 (rw) register accessor: Configuration of DIO3\n\nYou can [`read`](crate::Reg::read) this register and get [`ioc3::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ioc3::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc3`] module"]
+#[doc(alias = "IOC3")]
+pub type Ioc3 = crate::Reg<ioc3::Ioc3Spec>;
+#[doc = "Configuration of DIO3"]
+pub mod ioc3;
+#[doc = "IOC4 (rw) register accessor: Configuration of DIO4\n\nYou can [`read`](crate::Reg::read) this register and get [`ioc4::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ioc4::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc4`] module"]
+#[doc(alias = "IOC4")]
+pub type Ioc4 = crate::Reg<ioc4::Ioc4Spec>;
+#[doc = "Configuration of DIO4"]
+pub mod ioc4;
+#[doc = "IOC5 (rw) register accessor: Configuration of DIO5\n\nYou can [`read`](crate::Reg::read) this register and get [`ioc5::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ioc5::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc5`] module"]
+#[doc(alias = "IOC5")]
+pub type Ioc5 = crate::Reg<ioc5::Ioc5Spec>;
+#[doc = "Configuration of DIO5"]
+pub mod ioc5;
+#[doc = "IOC6 (rw) register accessor: Configuration of DIO6\n\nYou can [`read`](crate::Reg::read) this register and get [`ioc6::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ioc6::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc6`] module"]
+#[doc(alias = "IOC6")]
+pub type Ioc6 = crate::Reg<ioc6::Ioc6Spec>;
+#[doc = "Configuration of DIO6"]
+pub mod ioc6;
+#[doc = "IOC7 (rw) register accessor: Configuration of DIO7\n\nYou can [`read`](crate::Reg::read) this register and get [`ioc7::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ioc7::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc7`] module"]
+#[doc(alias = "IOC7")]
+pub type Ioc7 = crate::Reg<ioc7::Ioc7Spec>;
+#[doc = "Configuration of DIO7"]
+pub mod ioc7;
+#[doc = "IOC8 (rw) register accessor: Configuration of DIO8\n\nYou can [`read`](crate::Reg::read) this register and get [`ioc8::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ioc8::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc8`] module"]
+#[doc(alias = "IOC8")]
+pub type Ioc8 = crate::Reg<ioc8::Ioc8Spec>;
+#[doc = "Configuration of DIO8"]
+pub mod ioc8;
+#[doc = "IOC9 (rw) register accessor: Configuration of DIO9\n\nYou can [`read`](crate::Reg::read) this register and get [`ioc9::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ioc9::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc9`] module"]
+#[doc(alias = "IOC9")]
+pub type Ioc9 = crate::Reg<ioc9::Ioc9Spec>;
+#[doc = "Configuration of DIO9"]
+pub mod ioc9;
+#[doc = "IOC10 (rw) register accessor: Configuration of DIO10\n\nYou can [`read`](crate::Reg::read) this register and get [`ioc10::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ioc10::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc10`] module"]
+#[doc(alias = "IOC10")]
+pub type Ioc10 = crate::Reg<ioc10::Ioc10Spec>;
+#[doc = "Configuration of DIO10"]
+pub mod ioc10;
+#[doc = "IOC11 (rw) register accessor: Configuration of DIO11\n\nYou can [`read`](crate::Reg::read) this register and get [`ioc11::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ioc11::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc11`] module"]
+#[doc(alias = "IOC11")]
+pub type Ioc11 = crate::Reg<ioc11::Ioc11Spec>;
+#[doc = "Configuration of DIO11"]
+pub mod ioc11;
+#[doc = "IOC12 (rw) register accessor: Configuration of DIO12\n\nYou can [`read`](crate::Reg::read) this register and get [`ioc12::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ioc12::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc12`] module"]
+#[doc(alias = "IOC12")]
+pub type Ioc12 = crate::Reg<ioc12::Ioc12Spec>;
+#[doc = "Configuration of DIO12"]
+pub mod ioc12;
+#[doc = "IOC13 (rw) register accessor: Configuration of DIO13\n\nYou can [`read`](crate::Reg::read) this register and get [`ioc13::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ioc13::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc13`] module"]
+#[doc(alias = "IOC13")]
+pub type Ioc13 = crate::Reg<ioc13::Ioc13Spec>;
+#[doc = "Configuration of DIO13"]
+pub mod ioc13;
+#[doc = "IOC14 (rw) register accessor: Configuration of DIO14\n\nYou can [`read`](crate::Reg::read) this register and get [`ioc14::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ioc14::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc14`] module"]
+#[doc(alias = "IOC14")]
+pub type Ioc14 = crate::Reg<ioc14::Ioc14Spec>;
+#[doc = "Configuration of DIO14"]
+pub mod ioc14;
+#[doc = "IOC15 (rw) register accessor: Configuration of DIO15\n\nYou can [`read`](crate::Reg::read) this register and get [`ioc15::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ioc15::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc15`] module"]
+#[doc(alias = "IOC15")]
+pub type Ioc15 = crate::Reg<ioc15::Ioc15Spec>;
+#[doc = "Configuration of DIO15"]
+pub mod ioc15;
+#[doc = "IOC16 (rw) register accessor: Configuration of DIO16\n\nYou can [`read`](crate::Reg::read) this register and get [`ioc16::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ioc16::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc16`] module"]
+#[doc(alias = "IOC16")]
+pub type Ioc16 = crate::Reg<ioc16::Ioc16Spec>;
+#[doc = "Configuration of DIO16"]
+pub mod ioc16;
+#[doc = "IOC17 (rw) register accessor: Configuration of DIO17\n\nYou can [`read`](crate::Reg::read) this register and get [`ioc17::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ioc17::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc17`] module"]
+#[doc(alias = "IOC17")]
+pub type Ioc17 = crate::Reg<ioc17::Ioc17Spec>;
+#[doc = "Configuration of DIO17"]
+pub mod ioc17;
+#[doc = "IOC18 (rw) register accessor: Configuration of DIO18\n\nYou can [`read`](crate::Reg::read) this register and get [`ioc18::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ioc18::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc18`] module"]
+#[doc(alias = "IOC18")]
+pub type Ioc18 = crate::Reg<ioc18::Ioc18Spec>;
+#[doc = "Configuration of DIO18"]
+pub mod ioc18;
+#[doc = "IOC19 (rw) register accessor: Configuration of DIO19\n\nYou can [`read`](crate::Reg::read) this register and get [`ioc19::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ioc19::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc19`] module"]
+#[doc(alias = "IOC19")]
+pub type Ioc19 = crate::Reg<ioc19::Ioc19Spec>;
+#[doc = "Configuration of DIO19"]
+pub mod ioc19;
+#[doc = "IOC20 (rw) register accessor: Configuration of DIO20\n\nYou can [`read`](crate::Reg::read) this register and get [`ioc20::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ioc20::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc20`] module"]
+#[doc(alias = "IOC20")]
+pub type Ioc20 = crate::Reg<ioc20::Ioc20Spec>;
+#[doc = "Configuration of DIO20"]
+pub mod ioc20;
+#[doc = "IOC21 (rw) register accessor: Configuration of DIO21\n\nYou can [`read`](crate::Reg::read) this register and get [`ioc21::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ioc21::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc21`] module"]
+#[doc(alias = "IOC21")]
+pub type Ioc21 = crate::Reg<ioc21::Ioc21Spec>;
+#[doc = "Configuration of DIO21"]
+pub mod ioc21;
+#[doc = "IOC22 (rw) register accessor: Configuration of DIO22\n\nYou can [`read`](crate::Reg::read) this register and get [`ioc22::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ioc22::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc22`] module"]
+#[doc(alias = "IOC22")]
+pub type Ioc22 = crate::Reg<ioc22::Ioc22Spec>;
+#[doc = "Configuration of DIO22"]
+pub mod ioc22;
+#[doc = "IOC23 (rw) register accessor: Configuration of DIO23\n\nYou can [`read`](crate::Reg::read) this register and get [`ioc23::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ioc23::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc23`] module"]
+#[doc(alias = "IOC23")]
+pub type Ioc23 = crate::Reg<ioc23::Ioc23Spec>;
+#[doc = "Configuration of DIO23"]
+pub mod ioc23;
+#[doc = "IOC24 (rw) register accessor: Configuration of DIO24\n\nYou can [`read`](crate::Reg::read) this register and get [`ioc24::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ioc24::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc24`] module"]
+#[doc(alias = "IOC24")]
+pub type Ioc24 = crate::Reg<ioc24::Ioc24Spec>;
+#[doc = "Configuration of DIO24"]
+pub mod ioc24;
+#[doc = "IOC25 (rw) register accessor: Configuration of DIO25\n\nYou can [`read`](crate::Reg::read) this register and get [`ioc25::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ioc25::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc25`] module"]
+#[doc(alias = "IOC25")]
+pub type Ioc25 = crate::Reg<ioc25::Ioc25Spec>;
+#[doc = "Configuration of DIO25"]
+pub mod ioc25;
+#[doc = "IOC26 (rw) register accessor: Configuration of DIO26\n\nYou can [`read`](crate::Reg::read) this register and get [`ioc26::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ioc26::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc26`] module"]
+#[doc(alias = "IOC26")]
+pub type Ioc26 = crate::Reg<ioc26::Ioc26Spec>;
+#[doc = "Configuration of DIO26"]
+pub mod ioc26;
+#[doc = "IOC27 (rw) register accessor: Configuration of DIO27\n\nYou can [`read`](crate::Reg::read) this register and get [`ioc27::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ioc27::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc27`] module"]
+#[doc(alias = "IOC27")]
+pub type Ioc27 = crate::Reg<ioc27::Ioc27Spec>;
+#[doc = "Configuration of DIO27"]
+pub mod ioc27;
+#[doc = "IOC28 (rw) register accessor: Configuration of DIO28\n\nYou can [`read`](crate::Reg::read) this register and get [`ioc28::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ioc28::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc28`] module"]
+#[doc(alias = "IOC28")]
+pub type Ioc28 = crate::Reg<ioc28::Ioc28Spec>;
+#[doc = "Configuration of DIO28"]
+pub mod ioc28;
+#[doc = "IOC29 (rw) register accessor: Configuration of DIO29\n\nYou can [`read`](crate::Reg::read) this register and get [`ioc29::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ioc29::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc29`] module"]
+#[doc(alias = "IOC29")]
+pub type Ioc29 = crate::Reg<ioc29::Ioc29Spec>;
+#[doc = "Configuration of DIO29"]
+pub mod ioc29;
+#[doc = "IOC30 (rw) register accessor: Configuration of DIO30\n\nYou can [`read`](crate::Reg::read) this register and get [`ioc30::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ioc30::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc30`] module"]
+#[doc(alias = "IOC30")]
+pub type Ioc30 = crate::Reg<ioc30::Ioc30Spec>;
+#[doc = "Configuration of DIO30"]
+pub mod ioc30;
+#[doc = "IOC31 (rw) register accessor: Configuration of DIO31\n\nYou can [`read`](crate::Reg::read) this register and get [`ioc31::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ioc31::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc31`] module"]
+#[doc(alias = "IOC31")]
+pub type Ioc31 = crate::Reg<ioc31::Ioc31Spec>;
+#[doc = "Configuration of DIO31"]
+pub mod ioc31;
+#[doc = "IOC32 (rw) register accessor: Configuration of DIO32\n\nYou can [`read`](crate::Reg::read) this register and get [`ioc32::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ioc32::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc32`] module"]
+#[doc(alias = "IOC32")]
+pub type Ioc32 = crate::Reg<ioc32::Ioc32Spec>;
+#[doc = "Configuration of DIO32"]
+pub mod ioc32;
+#[doc = "IOC33 (rw) register accessor: Configuration of DIO33\n\nYou can [`read`](crate::Reg::read) this register and get [`ioc33::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ioc33::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc33`] module"]
+#[doc(alias = "IOC33")]
+pub type Ioc33 = crate::Reg<ioc33::Ioc33Spec>;
+#[doc = "Configuration of DIO33"]
+pub mod ioc33;
+#[doc = "IOC34 (rw) register accessor: Configuration of DIO34\n\nYou can [`read`](crate::Reg::read) this register and get [`ioc34::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ioc34::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc34`] module"]
+#[doc(alias = "IOC34")]
+pub type Ioc34 = crate::Reg<ioc34::Ioc34Spec>;
+#[doc = "Configuration of DIO34"]
+pub mod ioc34;
+#[doc = "IOC35 (rw) register accessor: Configuration of DIO35\n\nYou can [`read`](crate::Reg::read) this register and get [`ioc35::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ioc35::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc35`] module"]
+#[doc(alias = "IOC35")]
+pub type Ioc35 = crate::Reg<ioc35::Ioc35Spec>;
+#[doc = "Configuration of DIO35"]
+pub mod ioc35;
+#[doc = "IOC36 (rw) register accessor: Configuration of DIO36\n\nYou can [`read`](crate::Reg::read) this register and get [`ioc36::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ioc36::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc36`] module"]
+#[doc(alias = "IOC36")]
+pub type Ioc36 = crate::Reg<ioc36::Ioc36Spec>;
+#[doc = "Configuration of DIO36"]
+pub mod ioc36;
+#[doc = "IOC37 (rw) register accessor: Configuration of DIO37\n\nYou can [`read`](crate::Reg::read) this register and get [`ioc37::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ioc37::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc37`] module"]
+#[doc(alias = "IOC37")]
+pub type Ioc37 = crate::Reg<ioc37::Ioc37Spec>;
+#[doc = "Configuration of DIO37"]
+pub mod ioc37;
+#[doc = "IOC38 (rw) register accessor: Configuration of DIO38\n\nYou can [`read`](crate::Reg::read) this register and get [`ioc38::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ioc38::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc38`] module"]
+#[doc(alias = "IOC38")]
+pub type Ioc38 = crate::Reg<ioc38::Ioc38Spec>;
+#[doc = "Configuration of DIO38"]
+pub mod ioc38;
+#[doc = "IOC39 (rw) register accessor: Configuration of DIO39\n\nYou can [`read`](crate::Reg::read) this register and get [`ioc39::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`ioc39::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@ioc39`] module"]
+#[doc(alias = "IOC39")]
+pub type Ioc39 = crate::Reg<ioc39::Ioc39Spec>;
+#[doc = "Configuration of DIO39"]
+pub mod ioc39;
+#[doc = "DTBCFG (rw) register accessor: DTB configuration\n\nYou can [`read`](crate::Reg::read) this register and get [`dtbcfg::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dtbcfg::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dtbcfg`] module"]
+#[doc(alias = "DTBCFG")]
+pub type Dtbcfg = crate::Reg<dtbcfg::DtbcfgSpec>;
+#[doc = "DTB configuration"]
+pub mod dtbcfg;
+#[doc = "DTBOE (rw) register accessor: DTB output enable\n\nYou can [`read`](crate::Reg::read) this register and get [`dtboe::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dtboe::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dtboe`] module"]
+#[doc(alias = "DTBOE")]
+pub type Dtboe = crate::Reg<dtboe::DtboeSpec>;
+#[doc = "DTB output enable"]
+pub mod dtboe;
+#[doc = "EVTCFG (rw) register accessor: Event configuration. This register is used to select DIO for IOC to publish event on AON event fabric. It also contains enable bit that is used to mask the event and event flag bit.\n\nYou can [`read`](crate::Reg::read) this register and get [`evtcfg::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`evtcfg::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@evtcfg`] module"]
+#[doc(alias = "EVTCFG")]
+pub type Evtcfg = crate::Reg<evtcfg::EvtcfgSpec>;
+#[doc = "Event configuration. This register is used to select DIO for IOC to publish event on AON event fabric. It also contains enable bit that is used to mask the event and event flag bit."]
+pub mod evtcfg;
+#[doc = "TEST (rw) register accessor: Test register.\n\nYou can [`read`](crate::Reg::read) this register and get [`test::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`test::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@test`] module"]
+#[doc(alias = "TEST")]
+pub type Test = crate::Reg<test::TestSpec>;
+#[doc = "Test register."]
+pub mod test;
+#[doc = "DTBSTAT (r) register accessor: DTB status register. This register captures the value of DTBL3 mux layer output.\n\nYou can [`read`](crate::Reg::read) this register and get [`dtbstat::R`]. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dtbstat`] module"]
+#[doc(alias = "DTBSTAT")]
+pub type Dtbstat = crate::Reg<dtbstat::DtbstatSpec>;
+#[doc = "DTB status register. This register captures the value of DTBL3 mux layer output."]
+pub mod dtbstat;
+#[doc = "DTBMUXCFG0 (rw) register accessor: DTB mux configuration 0 register. This register is used to configure DTB level 0 and level 1 mux layers.\n\nYou can [`read`](crate::Reg::read) this register and get [`dtbmuxcfg0::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dtbmuxcfg0::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dtbmuxcfg0`] module"]
+#[doc(alias = "DTBMUXCFG0")]
+pub type Dtbmuxcfg0 = crate::Reg<dtbmuxcfg0::Dtbmuxcfg0Spec>;
+#[doc = "DTB mux configuration 0 register. This register is used to configure DTB level 0 and level 1 mux layers."]
+pub mod dtbmuxcfg0;
+#[doc = "DTBMUXCFG1 (rw) register accessor: DTB mux configuration 1 register. This register is used to configure DTB level 2 and level 3 mux layers.\n\nYou can [`read`](crate::Reg::read) this register and get [`dtbmuxcfg1::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`dtbmuxcfg1::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).\n\nFor information about available fields see [`mod@dtbmuxcfg1`] module"]
+#[doc(alias = "DTBMUXCFG1")]
+pub type Dtbmuxcfg1 = crate::Reg<dtbmuxcfg1::Dtbmuxcfg1Spec>;
+#[doc = "DTB mux configuration 1 register. This register is used to configure DTB level 2 and level 3 mux layers."]
+pub mod dtbmuxcfg1;
